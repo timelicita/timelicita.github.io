@@ -4,109 +4,391 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TimeLicita AI — Sua assessoria de licitação trabalhando por você</title>
-<meta name="description" content="Curso TimeLicita AI: monte com o Claude uma assessoria de licitação que busca editais, avisa o cliente no WhatsApp e organiza a sua agenda.">
+<meta name="description" content="Curso TimeLicita AI: monte com o Claude uma assessoria de licitação que busca editais, avisa o cliente no WhatsApp, marca a agenda e confere a habilitação.">
 <meta property="og:title" content="TimeLicita AI — Segunda-feira, 7h. A sua assessoria já começou a trabalhar.">
 <meta property="og:image" content="poster.jpg">
 <link rel="icon" href="logo.png">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#0E0E10}
-a{color:#F0383E}a:hover{color:#ff6a6f}
+/* VOICE: direto, de quem vive licitação; IDEA: o "dia da assessoria" que roda sozinho;
+   PICTURE: linha do tempo + prints reais; COLOUR/TYPE: preto, branco e vermelho da marca, Poppins + Inter;
+   LAYOUT: faixas largas, uma ideia por dobra, botão a cada 2 seções. */
+:root{--bg:#0E0E10;--bg2:#16161A;--line:#26262E;--ink:#F4F3F6;--mut:#A9A6B1;--soft:#C9C7CF;--red:#E3242B;--red2:#FF8A8E;--light:#F7F6F8;--dark:#141418}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:72px}
+h1,h2,h3{font-family:Poppins,sans-serif;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,44px);line-height:1.12;font-weight:800}
+h3{font-size:21px;line-height:1.25;font-weight:700}
+p{margin:0}
+a{color:var(--red2)}
+img{max-width:100%;display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.narrow{max-width:760px;margin:0 auto;padding:0 24px}
+.band{padding:96px 0}
+.light{background:var(--light);color:var(--dark)}
+.light .mut{color:#5B5864}
+.eyebrow{font:700 14px Poppins,sans-serif;color:var(--red2);margin-bottom:12px}
+.light .eyebrow{color:#C41E24}
+.mut{color:var(--mut)}
+.center{text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font:700 17px Poppins,sans-serif;padding:17px 32px;border-radius:999px;min-height:48px;transition:transform .15s}
+.btn:hover{color:#fff;transform:translateY(-2px)}
+.btn.ghost{background:transparent;border:1px solid #3A3A44}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:30px}
+.light .card{background:#fff;border-color:#E4E2E8}
+.ck{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.ck li{display:flex;gap:12px}
+.ck li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/12px no-repeat}
+.ck.no li::before{background:#3A3A44 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E") center/11px no-repeat}
+.light .ck.no li::before{background-color:#9A97A3}
+.shot{border-radius:16px;border:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.light .shot{border-color:#E4E2E8;box-shadow:0 24px 50px rgba(20,20,24,.15)}
+.tag{display:inline-block;font:600 13px Inter,sans-serif;padding:6px 12px;border-radius:999px;background:#24161A;color:var(--red2)}
+details{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px 24px}
+summary{cursor:pointer;list-style:none;font:600 18px Poppins,sans-serif;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--red2);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:var(--soft)}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{padding:16px 14px;border-bottom:1px solid #E4E2E8;text-align:left;vertical-align:top}
+th{font:700 14px Poppins,sans-serif}
+td.y{color:#1F8F4E;font-weight:600}td.n{color:#8A8793}
+.scroll{overflow-x:auto}
+.price{font:800 44px/1 Poppins,sans-serif;color:#fff}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(14,14,16,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+.sticky .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:10px}
+.sticky .btn{padding:11px 22px;font-size:15px;min-height:44px}
+.lock{position:relative;overflow:hidden}
+.lock .blur{filter:blur(5px);user-select:none;opacity:.55}
+@media (max-width:600px){.band{padding:64px 0}.hide-sm{display:none}.timeline li{gap:16px!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
-
-<style>html{scroll-behavior:smooth}@media (max-width:600px){#como li{gap:16px!important}}</style>
 </head>
 <body>
 
+<div style="background:var(--red);color:#fff;text-align:center;font-size:15px;font-weight:600;padding:10px 16px">Preço de lançamento: curso completo por R$ 397,90 · vagas de instalação ao vivo limitadas · <a href="#planos" style="color:#fff">ver planos</a></div>
 
-<div style="background: #0E0E10; color: #F4F3F6; font-family: Inter, system-ui, sans-serif; font-size: 18px; line-height: 1.6">
-
-<header style="max-width: 1080px; margin: 0 auto; padding: 28px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
-<img src="logo.png" alt="TimeLicita AI" style="height: 34px; width: auto">
-<a href="#planos" style="color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px; padding: 12px 20px; border: 1px solid #3A3A44; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Quero acesso</a>
+<header class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:24px;padding-bottom:24px">
+<img src="logo.png" alt="TimeLicita AI" style="height:34px;width:auto">
+<nav style="display:flex;align-items:center;gap:24px;font-size:15px">
+<a href="#como" class="hide-sm" style="color:var(--soft);text-decoration:none">Como funciona</a>
+<a href="#sistemas" class="hide-sm" style="color:var(--soft);text-decoration:none">O que você recebe</a>
+<a href="#duvidas" class="hide-sm" style="color:var(--soft);text-decoration:none">Dúvidas</a>
+<a href="#planos" class="btn ghost" style="padding:11px 20px;font-size:15px;min-height:44px">Quero acesso</a>
+</nav>
 </header>
 
-<section style="max-width: 860px; margin: 0 auto; padding: 96px 24px 72px; text-align: center">
-<p style="margin: 0 0 24px; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #A9A6B1">Para assessores e analistas de licitação</p>
-<h1 style="margin: 0 0 28px; font-family: Poppins, sans-serif; font-weight: 800; font-size: clamp(40px, 6vw, 72px); line-height: 1.05; letter-spacing: -0.02em; color: #FFFFFF">Segunda-feira, 7h.<br>A sua assessoria já começou a trabalhar.</h1>
-<p style="margin: 0 auto 44px; max-width: 560px; color: #C9C7CF; font-size: 20px">E você ainda nem abriu o computador.</p>
-<a href="#como" style="display: inline-flex; align-items: center; justify-content: center; background: #E3242B; color: #FFFFFF; text-decoration: none; font-family: Poppins, sans-serif; font-weight: 700; font-size: 17px; padding: 18px 34px; border-radius: 999px; min-height: 44px; box-sizing: border-box">Ver como isso acontece</a>
+<!-- HERO -->
+<section class="narrow center" style="padding-top:72px;padding-bottom:56px">
+<p style="font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:22px">Para assessores, analistas e empresas que licitam</p>
+<h1 style="font-weight:800;font-size:clamp(40px,6vw,70px);line-height:1.05;letter-spacing:-.02em;margin-bottom:26px">Segunda-feira, 7h.<br>A sua assessoria já começou a trabalhar.</h1>
+<p style="font-size:20px;color:var(--soft);max-width:600px;margin:0 auto 40px">Enquanto você ainda nem abriu o computador, o Claude já procurou os editais, avisou o seu cliente no WhatsApp e marcou a sessão na sua agenda.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center">
+<a href="#planos" class="btn">Quero minha assessoria no automático</a>
+<a href="#como" class="btn ghost">Ver como acontece</a>
+</div>
+<div style="margin:40px auto 0;display:inline-flex;align-items:center;gap:14px;text-align:left">
+<img src="robson.jpg" alt="Foto do Robson" style="width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--red)">
+<p style="font-size:15px;color:var(--soft);line-height:1.45"><strong style="color:#fff">Com Robson</strong>, assessor de licitações<br>+3 anos · +R$ 40 mi em contratos públicos ganhos</p>
+</div>
 </section>
 
-<section id="como" style="max-width: 640px; margin: 0 auto; padding: 72px 24px 96px">
-<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column">
-<li style="display: flex; gap: 28px; padding: 26px 0; border-top: 1px solid #24242B">
-<span style="flex: none; width: 72px; font-family: Poppins, sans-serif; font-weight: 700; font-size: 20px; color: #FF8A8E">07:00</span>
-<span style="color: #E4E2E8">O Claude procura editais para cada um dos seus clientes.</span>
-</li>
-<li style="display: flex; gap: 28px; padding: 26px 0; border-top: 1px solid #24242B">
-<span style="flex: none; width: 72px; font-family: Poppins, sans-serif; font-weight: 700; font-size: 20px; color: #FF8A8E">07:12</span>
-<span style="color: #E4E2E8">As oportunidades chegam no WhatsApp do cliente, com o edital em PDF.</span>
-</li>
-<li style="display: flex; gap: 28px; padding: 26px 0; border-top: 1px solid #24242B">
-<span style="flex: none; width: 72px; font-family: Poppins, sans-serif; font-weight: 700; font-size: 20px; color: #FF8A8E">07:30</span>
-<span style="color: #E4E2E8">O cliente responde "vamos participar". O pregão já está na sua agenda.</span>
-</li>
-<li style="display: flex; gap: 28px; padding: 26px 0; border-top: 1px solid #24242B; border-bottom: 1px solid #24242B">
-<span style="flex: none; width: 72px; font-family: Poppins, sans-serif; font-weight: 700; font-size: 20px; color: #FFFFFF">08:00</span>
-<span style="color: #FFFFFF; font-weight: 600">Você chega, toma um café e decide. O resto já está feito.</span>
-</li>
+<!-- NÚMEROS -->
+<section class="wrap" style="padding-bottom:40px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden">
+<div style="background:var(--bg);padding:28px"><p style="font:800 42px/1 Poppins;color:#fff">16</p><p class="mut" style="margin-top:8px;font-size:15px">videoaulas curtas, passo a passo</p></div>
+<div style="background:var(--bg);padding:28px"><p style="font:800 42px/1 Poppins;color:#fff">5</p><p class="mut" style="margin-top:8px;font-size:15px">sistemas trabalhando juntos todo dia</p></div>
+<div style="background:var(--bg);padding:28px"><p style="font:800 42px/1 Poppins;color:#fff">0</p><p class="mut" style="margin-top:8px;font-size:15px">linhas de código para escrever</p></div>
+<div style="background:var(--bg);padding:28px"><p style="font:800 42px/1 Poppins;color:#fff">1</p><p class="mut" style="margin-top:8px;font-size:15px">sistema com a sua marca no lugar das planilhas</p></div>
+</div>
+</section>
+
+<!-- LINHA DO TEMPO -->
+<section id="como" class="band">
+<div class="narrow">
+<p class="eyebrow center">Um dia comum, depois do curso</p>
+<h2 class="center" style="margin-bottom:48px">O que acontece antes de você chegar</h2>
+<ol class="timeline" style="margin:0;padding:0;list-style:none">
+<li style="display:flex;gap:28px;padding:24px 0;border-top:1px solid var(--line)"><span style="flex:none;width:72px;font:700 20px Poppins;color:var(--red2)">07:00</span><span style="color:#E4E2E8">O Claude confere a validade das certidões de cada empresa e avisa o que está para vencer.</span></li>
+<li style="display:flex;gap:28px;padding:24px 0;border-top:1px solid var(--line)"><span style="flex:none;width:72px;font:700 20px Poppins;color:var(--red2)">07:30</span><span style="color:#E4E2E8">Procura os editais de cada cliente, com o produto, a região e o valor que ele atende.</span></li>
+<li style="display:flex;gap:28px;padding:24px 0;border-top:1px solid var(--line)"><span style="flex:none;width:72px;font:700 20px Poppins;color:var(--red2)">07:45</span><span style="color:#E4E2E8">As oportunidades chegam no grupo do cliente no WhatsApp, com o edital em PDF.</span></li>
+<li style="display:flex;gap:28px;padding:24px 0;border-top:1px solid var(--line)"><span style="flex:none;width:72px;font:700 20px Poppins;color:var(--red2)">segunda</span><span style="color:#E4E2E8">O relatório da semana de cada cliente já está no grupo dele.</span></li>
+<li style="display:flex;gap:28px;padding:24px 0;border-top:1px solid var(--line)"><span style="flex:none;width:72px;font:700 20px Poppins;color:var(--red2)">17:00</span><span style="color:#E4E2E8">O que o cliente aceitou vai para o seu sistema e para o Google Agenda, com aviso antes da sessão.</span></li>
+<li style="display:flex;gap:28px;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><span style="flex:none;width:72px;font:700 20px Poppins;color:#fff">e você?</span><span style="color:#fff;font-weight:600">Decide, confere e atende mais clientes. O trabalho repetido já foi feito.</span></li>
 </ol>
-</section>
-
-<section style="max-width: 960px; margin: 0 auto; padding: 0 24px 112px">
-<video src="video.mp4" poster="poster.jpg" controls="" muted="" loop="" playsinline="" preload="metadata" aria-label="Demonstração do sistema TimeLicita AI" style="display: block; width: 100%; max-width: 380px; margin: 0 auto; height: auto; border-radius: 20px; border: 1px solid #2A2A32"></video>
-<p style="margin: 18px 0 0; text-align: center; color: #A9A6B1; font-size: 15px">Sem programar. Sem planilha. Só o Claude, configurado do jeito certo.</p>
-</section>
-
-<section style="max-width: 860px; margin: 0 auto; padding: 0 24px 112px; text-align: center">
-<h2 style="margin: 0 0 20px; font-family: Poppins, sans-serif; font-weight: 800; font-size: clamp(32px, 4.5vw, 48px); line-height: 1.12; color: #FFFFFF">Eu uso isso todos os dias.<br>Agora você pode montar o seu.</h2>
-<div style="margin: 40px auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 48px">
-<div><p style="margin: 0; font-family: Poppins, sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: #FFFFFF">+R$ 40 mi</p><p style="margin: 8px 0 0; color: #A9A6B1; font-size: 15px">em contratos públicos ganhos</p></div>
-<div><p style="margin: 0; font-family: Poppins, sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: #FFFFFF">3h</p><p style="margin: 8px 0 0; color: #A9A6B1; font-size: 15px">a menos de trabalho por dia</p></div>
-<div><p style="margin: 0; font-family: Poppins, sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: #FFFFFF">16</p><p style="margin: 8px 0 0; color: #A9A6B1; font-size: 15px">aulas curtas, passo a passo</p></div>
-</div>
-<div style="margin: 48px auto 0; display: inline-flex; align-items: center; gap: 14px; text-align: left">
-<img src="robson.jpg" alt="Foto do Robson" style="width: 52px; height: 52px; border-radius: 999px; object-fit: cover; object-position: center top; flex: none">
-<p style="margin: 0; color: #C9C7CF; font-size: 15px; line-height: 1.45"><strong style="color: #FFFFFF">Robson</strong>, assessor de licitações<br>há mais de 3 anos</p>
+<p class="mut center" style="margin-top:22px;font-size:15px">Os horários são exemplos: você escolhe os seus.</p>
 </div>
 </section>
 
-<section id="planos" style="border-top: 1px solid #1E1E24">
-<div style="max-width: 880px; margin: 0 auto; padding: 104px 24px 96px">
-<h2 style="margin: 0 0 56px; text-align: center; font-family: Poppins, sans-serif; font-weight: 800; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; color: #FFFFFF">Escolha como começar</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<!-- VÍDEO -->
+<section class="wrap" style="padding-bottom:96px">
+<video src="video.mp4" poster="poster.jpg" controls muted loop playsinline preload="metadata" aria-label="Vídeo de apresentação do TimeLicita AI" style="display:block;width:100%;max-width:380px;margin:0 auto;border-radius:20px;border:1px solid var(--line)"></video>
+<p class="mut center" style="margin-top:16px;font-size:15px">Em 1 minuto você entende a ideia. Ative o som.</p>
+</section>
 
-<div style="flex: 1 1 340px; min-width: 0; border: 1px solid #2A2A32; border-radius: 22px; padding: 36px; display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-family: Poppins, sans-serif; font-weight: 600; font-size: 20px; color: #FFFFFF">Você monta</p>
-<p style="margin: 0; color: #A9A6B1; font-size: 16px">O curso completo, no seu ritmo.</p>
-<p style="margin: 8px 0 0; font-family: Poppins, sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: #FFFFFF">R$ 397,90</p>
-<p style="margin: 0; color: #A9A6B1; font-size: 14px">ou em até 12x no cartão</p>
-<a href="https://pay.hotmart.com/F108731410W" style="margin-top: 12px; text-align: center; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 24px; border-radius: 999px; border: 1px solid #4A4A55; min-height: 44px; box-sizing: border-box">Quero o curso</a>
+<!-- DOR -->
+<section class="band light">
+<div class="wrap">
+<p class="eyebrow center">Você conhece essa rotina</p>
+<h2 class="center" style="max-width:820px;margin:0 auto 48px">Enquanto você faz trabalho repetido, a licitação do seu cliente passa</h2>
+<div class="grid2">
+<div class="card"><h3 style="margin-bottom:10px">Horas procurando edital para cada empresa</h3><p class="mut">Portal por portal, filtro por filtro, cliente por cliente. Baixa o PDF, monta a mensagem e manda um por um. Toda semana, de novo.</p></div>
+<div class="card"><h3 style="margin-bottom:10px">Licitação esquecida é dinheiro perdido</h3><p class="mut">O cliente aceitou no grupo, a mensagem subiu e ninguém anotou. Quando alguém lembra, a sessão já passou.</p></div>
+<div class="card"><h3 style="margin-bottom:10px">Planilha para tudo</h3><p class="mut">Uma para senhas, outra para certidões, outra para disputas. Nenhuma atualizada e nenhuma visão do todo.</p></div>
+<div class="card"><h3 style="margin-bottom:10px">Edital de 80 páginas para conferir</h3><p class="mut">Exigência por exigência contra os documentos da empresa, com medo do detalhe que inabilita.</p></div>
 </div>
-
-<div style="flex: 1 1 340px; min-width: 0; border: 2px solid #E3242B; border-radius: 22px; padding: 36px; display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-family: Poppins, sans-serif; font-weight: 600; font-size: 20px; color: #FFFFFF">Eu monto com você</p>
-<p style="margin: 0; color: #A9A6B1; font-size: 16px">O curso completo + instalação ao vivo comigo. Vagas limitadas.</p>
-<p style="margin: 8px 0 0; font-family: Poppins, sans-serif; font-weight: 800; font-size: 40px; line-height: 1; color: #FFFFFF">R$ 597,90</p>
-<p style="margin: 0; color: #A9A6B1; font-size: 14px">ou em até 12x no cartão</p>
-<a href="https://pay.hotmart.com/A108731458E" style="margin-top: 12px; text-align: center; background: #E3242B; color: #FFFFFF; text-decoration: none; font-family: Poppins, sans-serif; font-weight: 700; font-size: 17px; padding: 16px 24px; border-radius: 999px; min-height: 44px; box-sizing: border-box">Quero com instalação</a>
-</div>
-
-</div>
-<p style="margin: 32px 0 0; text-align: center; color: #A9A6B1; font-size: 15px">Acesso vitalício · Garantia de 7 dias · Bônus para quem entra agora</p>
 </div>
 </section>
 
-<footer style="max-width: 880px; margin: 0 auto; padding: 0 24px 72px; text-align: center">
-<p style="margin: 0 0 14px; color: #C9C7CF">Dúvida? Fala comigo direto.</p>
-<a href="https://wa.me/5562991788032?text=Ol%C3%A1%2C%20Robson!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20TimeLicita%20AI." style="display: inline-flex; align-items: center; gap: 10px; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 12px 22px; border: 1px solid #2E7D4F; border-radius: 999px; min-height: 44px; box-sizing: border-box"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>(62) 99178-8032</a>
-<p style="margin: 48px 0 0; color: #6B6873; font-size: 13px">TimeLicita AI · RBS Consultoria em Licitação</p>
+<!-- ANTES DEPOIS -->
+<section class="band">
+<div class="wrap">
+<p class="eyebrow center">Antes × depois</p>
+<h2 class="center" style="margin-bottom:48px">O que muda na sua semana</h2>
+<div class="grid2">
+<div class="card"><p style="font:700 18px Poppins;color:var(--mut);margin-bottom:20px">Sem o TimeLicita AI</p>
+<ul class="ck no" style="color:var(--soft)"><li>Busca manual em cada portal, para cada cliente</li><li>Oportunidade mandada à mão, uma por uma</li><li>Data da sessão anotada no papel ou na memória</li><li>Planilhas de senhas, certidões e disputas</li><li>Certidão vencida descoberta na hora de enviar</li><li>Relatório para o cliente feito no fim de semana</li></ul></div>
+<div class="card" style="border:2px solid var(--red)"><p style="font:700 18px Poppins;color:#fff;margin-bottom:20px">Com o TimeLicita AI</p>
+<ul class="ck"><li>Busca de cada cliente rodando sozinha, nos dias combinados</li><li>Oportunidade no WhatsApp do cliente, com o edital em PDF</li><li>Aceitas no Google Agenda, com aviso antes da sessão</li><li>Um sistema só, com a sua marca</li><li>Aviso antes de cada certidão vencer</li><li>Relatório semanal pronto toda segunda</li></ul></div>
+</div>
+<div class="center" style="margin-top:44px"><a href="#planos" class="btn">Quero essa semana</a></div>
+</div>
+</section>
+
+<!-- NÃO É PROMPT -->
+<section class="band light">
+<div class="wrap">
+<p class="eyebrow center">Não é mais um pacote de prompts</p>
+<h2 class="center" style="max-width:820px;margin:0 auto 16px">IA que só conversa × IA que trabalha por você</h2>
+<p class="mut center" style="max-width:640px;margin:0 auto 40px">Prompt pronto e chat ajudam a ler edital. Mas quem abre o portal, baixa o PDF e manda no grupo do cliente continua sendo você.</p>
+<div class="scroll card" style="padding:8px 16px">
+<table>
+<thead><tr><th>O que precisa ser feito</th><th>Chat / prompts prontos</th><th style="color:#C41E24">TimeLicita AI</th></tr></thead>
+<tbody>
+<tr><td>Ler e resumir o edital</td><td class="y">Sim</td><td class="y">Sim, contra os documentos da empresa</td></tr>
+<tr><td>Procurar editais para cada cliente</td><td class="n">Você faz</td><td class="y">Faz sozinho</td></tr>
+<tr><td>Mandar no WhatsApp do cliente com o PDF</td><td class="n">Você faz</td><td class="y">Faz sozinho</td></tr>
+<tr><td>Marcar a sessão no Google Agenda com aviso</td><td class="n">Você faz</td><td class="y">Faz sozinho</td></tr>
+<tr><td>Rodar todo dia no horário, sem você pedir</td><td class="n">Não</td><td class="y">Sim</td></tr>
+<tr><td>Sistema de gestão com a sua marca</td><td class="n">Não</td><td class="y">Sim</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<!-- 5 SISTEMAS -->
+<section id="sistemas" class="band">
+<div class="wrap">
+<p class="eyebrow center">O que você monta no curso</p>
+<h2 class="center" style="margin-bottom:14px">5 sistemas, cada um nascido de uma dor real</h2>
+<p class="mut center" style="max-width:640px;margin:0 auto 48px">Trabalhando juntos, todos os dias, dentro de um sistema com a sua marca.</p>
+<div class="grid3">
+<div class="card"><span class="tag">Sistema 01</span><h3 style="margin:14px 0 8px">Radar de Oportunidades</h3><p style="font-style:italic;color:var(--mut);margin-bottom:12px">"Passei a manhã procurando edital e não achei nada."</p><p style="color:var(--soft)">A busca de cada cliente roda sozinha e a oportunidade chega no grupo dele com o edital em PDF.</p></div>
+<div class="card"><span class="tag">Sistema 02</span><h3 style="margin:14px 0 8px">Auditor de Habilitação</h3><p style="font-style:italic;color:var(--mut);margin-bottom:12px">"Fui inabilitado por causa de um documento."</p><p style="color:var(--soft)">O edital inteiro confrontado com os documentos da empresa: o que está válido, o que vence e o que falta.</p></div>
+<div class="card"><span class="tag">Sistema 03</span><h3 style="margin:14px 0 8px">Controle de Certidões</h3><p style="font-style:italic;color:var(--mut);margin-bottom:12px">"A certidão venceu no dia do envio."</p><p style="color:var(--soft)">Conferência da validade e aviso antes de cada certidão vencer.</p></div>
+<div class="card"><span class="tag">Sistema 04</span><h3 style="margin:14px 0 8px">Agenda Blindada</h3><p style="font-style:italic;color:var(--mut);margin-bottom:12px">"O cliente aceitou e ninguém marcou."</p><p style="color:var(--soft)">O que o cliente aceitou vai para o sistema e para o Google Agenda, com aviso antes da sessão.</p></div>
+<div class="card"><span class="tag">Sistema 05</span><h3 style="margin:14px 0 8px">Relatório no Automático</h3><p style="font-style:italic;color:var(--mut);margin-bottom:12px">"Passo o fim de semana montando relatório."</p><p style="color:var(--soft)">Relatório semanal no grupo de cada cliente, mais a tela de desempenho.</p></div>
+<div class="card" style="border:2px solid var(--red);display:flex;flex-direction:column;justify-content:center"><h3 style="margin-bottom:10px">+ Documentos do dia a dia</h3><p style="color:var(--soft);margin-bottom:20px">Declarações no papel timbrado, propostas a partir da planilha do edital e peças prontas para revisar.</p><a href="#planos" class="btn" style="align-self:flex-start">Quero os 5 sistemas</a></div>
+</div>
+</div>
+</section>
+
+<!-- TELAS -->
+<section class="band light">
+<div class="wrap">
+<p class="eyebrow center">Uma espiada no resultado</p>
+<h2 class="center" style="max-width:820px;margin:0 auto 14px">É isso que você vai ter rodando na sua assessoria</h2>
+<p class="mut center" style="max-width:640px;margin:0 auto 48px">Telas com dados de demonstração. O passo a passo para chegar aqui está nas aulas.</p>
+<figure style="margin:0 0 28px"><img class="shot" src="tela-sistema.jpg" alt="Sistema de gestão com a agenda de licitações, etapas e valores" loading="lazy"><figcaption class="mut center" style="margin-top:12px;font-size:15px">Seu sistema de gestão, com o seu nome: agenda, credenciais, certidões, contratos e desempenho.</figcaption></figure>
+<div class="grid2">
+<figure style="margin:0"><img class="shot" src="tela-google-agenda.jpg" alt="Google Agenda com pregões marcados na semana" loading="lazy"><figcaption class="mut center" style="margin-top:12px;font-size:15px">As disputas aceitas no seu Google Agenda.</figcaption></figure>
+<figure style="margin:0"><img class="shot" src="tela-habilitacao.jpg" alt="Checklist de análise de habilitação com itens válidos, a vencer e não encontrados" loading="lazy"><figcaption class="mut center" style="margin-top:12px;font-size:15px">A habilitação conferida contra o edital.</figcaption></figure>
+</div>
+</div>
+</section>
+
+<!-- PROVA -->
+<section class="band">
+<div class="wrap">
+<p class="eyebrow center">Parece bom demais para ser verdade?</p>
+<h2 class="center" style="max-width:820px;margin:0 auto 14px">Não precisa acreditar só em mim</h2>
+<p class="mut center" style="max-width:640px;margin:0 auto 48px">Prints reais dos grupos dos meus clientes, com as mensagens que o sistema mandou. Nomes e telefones borrados.</p>
+<div class="grid3" style="align-items:start">
+<figure style="margin:0"><img class="shot" src="print-oportunidade.png" alt="Oportunidade de licitação chegando no grupo do cliente com o edital em PDF" loading="lazy"><figcaption class="mut center" style="margin-top:12px;font-size:15px">Oportunidade chegando no grupo, com o PDF</figcaption></figure>
+<figure style="margin:0"><img class="shot" src="print-cliente-ok.png" alt="Cliente respondendo que pode participar" loading="lazy"><figcaption class="mut center" style="margin-top:12px;font-size:15px">Cliente dando o ok para a disputa</figcaption></figure>
+<figure style="margin:0"><img class="shot" src="print-relatorio.png" alt="Relatório semanal enviado no grupo" loading="lazy"><figcaption class="mut center" style="margin-top:12px;font-size:15px">Relatório semanal, toda segunda</figcaption></figure>
+</div>
+</div>
+</section>
+
+<!-- PARA QUEM -->
+<section class="band light">
+<div class="wrap">
+<p class="eyebrow center">É para você?</p>
+<h2 class="center" style="margin-bottom:48px">Seja honesto com você mesmo</h2>
+<div class="grid2">
+<div class="card"><h3 style="margin-bottom:20px">É para você se…</h3><ul class="ck"><li>Você é assessor ou analista e cuida de mais de uma empresa</li><li>Sua empresa vende para o governo e quer as oportunidades chegando sozinhas</li><li>Você quer atender mais clientes sem contratar mais gente</li><li>Você já usa IA, mas ainda faz tudo no copia e cola</li><li>Você está começando uma assessoria e quer nascer organizado</li></ul></div>
+<div class="card"><h3 style="margin-bottom:20px">Não é para você se…</h3><ul class="ck no"><li>Procura uma fórmula mágica para ganhar licitação sem trabalhar</li><li>Não quer assinar um plano pago do Claude</li><li>Não pode deixar o computador ligado nos horários das rotinas</li><li>Quer que a IA decida tudo sozinha, sem você revisar nada</li></ul></div>
+</div>
+</div>
+</section>
+
+<!-- O CURSO -->
+<section class="band">
+<div class="wrap">
+<p class="eyebrow center">O curso</p>
+<h2 class="center" style="margin-bottom:14px">16 aulas, 4 etapas, um passo de cada vez</h2>
+<p class="mut center" style="max-width:640px;margin:0 auto 48px">Aulas curtas e diretas, cada uma com material para baixar. Você assiste, faz junto e no fim da etapa já tem aquela parte funcionando.</p>
+<div class="grid2">
+<div class="card"><span class="tag">Etapa 1 · 4 aulas</span><h3 style="margin:14px 0 8px">Preparando o terreno</h3><p style="color:var(--soft)">O jeito certo de pedir as coisas para o Claude, o ambiente pronto e a base que deixa a sua assessoria com cara de empresa.</p></div>
+<div class="card"><span class="tag">Etapa 2 · 2 aulas</span><h3 style="margin:14px 0 8px">Seu sistema de gestão</h3><p style="color:var(--soft)">O sistema com o seu nome, a sua cor e o seu logo, e cada tela explicada para o dia a dia.</p></div>
+<div class="card"><span class="tag">Etapa 3 · 6 aulas</span><h3 style="margin:14px 0 8px">Assessoria no automático</h3><p style="color:var(--soft)">Clientes, buscas, habilitação, rotinas, relatórios e documentos: os 5 sistemas ligados e rodando.</p></div>
+<div class="card"><span class="tag">Etapa 4 · 4 aulas</span><h3 style="margin:14px 0 8px">Na prática</h3><p style="color:var(--soft)">Um processo do começo ao fim, o que fazer quando algo der errado, o plano da sua primeira semana e a dica bônus.</p></div>
+</div>
+</div>
+</section>
+
+<!-- O QUE RECEBE -->
+<section class="band light">
+<div class="narrow">
+<p class="eyebrow center">Tudo o que você recebe</p>
+<h2 class="center" style="margin-bottom:40px">Uma assessoria pronta para rodar</h2>
+<div class="card" style="padding:0;overflow:hidden">
+<div style="display:flex;justify-content:space-between;gap:16px;padding:18px 24px;border-bottom:1px solid #EEECF1"><span>16 videoaulas passo a passo, com material para baixar</span><span class="mut" style="white-space:nowrap">R$ 997</span></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:18px 24px;border-bottom:1px solid #EEECF1"><span>Sistema de gestão com a sua marca</span><span class="mut" style="white-space:nowrap">R$ 697</span></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:18px 24px;border-bottom:1px solid #EEECF1"><span>Skills de busca, habilitação e rotinas</span><span class="mut" style="white-space:nowrap">R$ 497</span></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:18px 24px;border-bottom:1px solid #EEECF1"><span>Rotinas automáticas prontas, com Google Agenda</span><span class="mut" style="white-space:nowrap">R$ 397</span></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:18px 24px;border-bottom:1px solid #EEECF1"><span>Exemplos de busca de nichos diferentes</span><span class="mut" style="white-space:nowrap">R$ 297</span></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:18px 24px;border-bottom:1px solid #EEECF1"><span><strong>Bônus 1:</strong> Pacote Jurídico Pronto</span><span class="mut" style="white-space:nowrap">R$ 297</span></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:18px 24px;border-bottom:1px solid #EEECF1"><span><strong>Bônus 2:</strong> Kit Conquiste Clientes</span><span class="mut" style="white-space:nowrap">R$ 297</span></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:20px 24px;background:#F7F6F8;font-weight:600"><span>Valor total</span><span class="mut" style="text-decoration:line-through;white-space:nowrap">R$ 3.479</span></div>
+</div>
+<p class="center" style="margin-top:28px;font-size:20px">No preço de lançamento, tudo por <strong style="font:800 28px Poppins;color:#C41E24">R$ 397,90</strong></p>
+<p class="mut center" style="margin-top:8px;font-size:15px">Menos do que você cobra de um cliente por mês para fazer a busca dele à mão.</p>
+</div>
+</section>
+
+<!-- BÔNUS -->
+<section class="band">
+<div class="wrap">
+<p class="eyebrow center">Bônus inclusos</p>
+<h2 class="center" style="margin-bottom:48px">Para quem vai até o fim</h2>
+<div class="grid2">
+<div class="card"><span class="tag">Bônus 1</span><h3 style="margin:14px 0 8px">Pacote Jurídico Pronto</h3><p style="color:var(--soft)">Seis modelos editáveis para os momentos mais tensos de uma licitação, prontos para o Claude adaptar ao seu edital, no seu papel timbrado.</p></div>
+<div class="card"><span class="tag">Bônus 2</span><h3 style="margin:14px 0 8px">Kit Conquiste Clientes</h3><p style="color:var(--soft)">Tudo para vender a sua assessoria: quem procurar, o que dizer, quanto cobrar e como mostrar resultado ao cliente.</p></div>
+</div>
+</div>
+</section>
+
+<!-- PLANOS -->
+<section id="planos" class="band" style="border-top:1px solid #1E1E24">
+<div class="wrap" style="max-width:900px">
+<p class="eyebrow center">Planos</p>
+<h2 class="center" style="margin-bottom:48px">Escolha como você quer começar</h2>
+<div class="grid2" style="align-items:stretch">
+<div class="card" style="display:flex;flex-direction:column;gap:16px;padding:34px">
+<h3 style="font-size:24px">Você monta</h3><p class="mut" style="font-size:15px">O curso completo, no seu ritmo, seguindo as aulas.</p>
+<p class="price" style="margin-top:6px">R$ 397,90</p><p class="mut" style="font-size:14px;margin-top:-8px">ou em até 12x no cartão</p>
+<ul class="ck" style="font-size:16px"><li>As 16 aulas, com material para baixar</li><li>Sistema de gestão com a sua marca</li><li>Os 5 sistemas e as rotinas automáticas</li><li>Os 2 bônus</li><li>Acesso vitalício</li></ul>
+<a href="https://pay.hotmart.com/F108731410W" class="btn ghost" style="margin-top:auto">Quero o curso</a>
+</div>
+<div class="card" style="display:flex;flex-direction:column;gap:16px;padding:34px;border:2px solid var(--red);position:relative">
+<span style="position:absolute;top:-14px;left:34px;background:var(--red);color:#fff;font:700 13px Poppins;padding:5px 14px;border-radius:999px">MAIS COMPLETO · VAGAS LIMITADAS</span>
+<h3 style="font-size:24px">Eu monto com você</h3><p class="mut" style="font-size:15px">Tudo do curso + instalação ao vivo comigo.</p>
+<p class="price" style="margin-top:6px">R$ 597,90</p><p class="mut" style="font-size:14px;margin-top:-8px">ou em até 12x no cartão</p>
+<ul class="ck" style="font-size:16px"><li>Tudo do plano anterior</li><li>Chamada ao vivo de cerca de 1h30, com tela compartilhada</li><li>Sistema, skills, clientes, buscas e agenda configurados juntos</li><li>Tira-dúvidas durante a configuração</li><li>Você sai da chamada com a assessoria rodando</li></ul>
+<a href="https://pay.hotmart.com/A108731458E" class="btn" style="margin-top:auto">Quero com instalação</a>
+</div>
+</div>
+<p class="mut center" style="margin-top:28px;font-size:15px">Pagamento seguro pela Hotmart · Pix ou cartão em até 12x · Acesso liberado na hora</p>
+</div>
+</section>
+
+<!-- DEPOIS DA COMPRA + GARANTIA -->
+<section class="band light">
+<div class="wrap">
+<p class="eyebrow center">O que acontece depois da compra</p>
+<h2 class="center" style="margin-bottom:48px">Do pagamento à primeira busca</h2>
+<div class="grid3">
+<div class="card"><p style="font:800 36px Poppins;color:#C41E24">1</p><h3 style="margin:8px 0">Acesso liberado</h3><p class="mut">Pagamento confirmado, aulas e materiais liberados na hora.</p></div>
+<div class="card"><p style="font:800 36px Poppins;color:#C41E24">2</p><h3 style="margin:8px 0">Instalação</h3><p class="mut">Você segue as aulas no seu ritmo ou, no plano com instalação, a gente marca a chamada pelo WhatsApp.</p></div>
+<div class="card"><p style="font:800 36px Poppins;color:#C41E24">3</p><h3 style="margin:8px 0">Primeira busca rodando</h3><p class="mut">Com os clientes configurados, a primeira oportunidade chega no grupo com o edital em PDF.</p></div>
+</div>
+<div class="card" style="margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:24px;border:2px solid #1F8F4E">
+<p style="flex:none;width:84px;height:84px;border-radius:50%;background:#1F8F4E;color:#fff;display:flex;align-items:center;justify-content:center;font:800 30px Poppins">7</p>
+<div style="flex:1 1 300px"><h3 style="margin-bottom:6px">Garantia de 7 dias</h3><p class="mut">Assista, teste e, se não for para você, peça o reembolso pela própria Hotmart dentro de 7 dias e receba 100% do valor de volta.</p></div>
+</div>
+</div>
+</section>
+
+<!-- ROBSON -->
+<section class="band">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<img src="robson.jpg" alt="Foto do Robson" style="flex:0 0 280px;width:280px;height:350px;object-fit:cover;object-position:center top;border-radius:20px;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.5);margin:0 auto">
+<div style="flex:1 1 420px">
+<p class="eyebrow">Quem ensina</p>
+<h2 style="margin-bottom:18px">Prazer, eu sou o Robson</h2>
+<p style="color:var(--soft);margin-bottom:14px">Sou assessor de licitações e cuido de várias empresas ao mesmo tempo, de nichos diferentes: ótica, pneus, sinalização, alimentos, eventos culturais e software. Tudo o que está no curso é o que eu uso de verdade, todo dia, com esses clientes. Não é teoria.</p>
+<p style="color:var(--soft);margin-bottom:28px">Desenvolvi este sistema para resolver as dores que a gente tinha: horas conferindo habilitação, certidão vencida descoberta na última hora, sessão esquecida porque ninguém anotou.</p>
+<div style="display:flex;flex-wrap:wrap;gap:36px">
+<div><p style="font:800 32px/1 Poppins;color:#F0383E">+3 anos</p><p class="mut" style="font-size:14px;margin-top:6px">de experiência em licitação</p></div>
+<div><p style="font:800 32px/1 Poppins;color:#F0383E">+R$ 40 mi</p><p class="mut" style="font-size:14px;margin-top:6px">em contratos públicos ganhos</p></div>
+<div><p style="font:800 32px/1 Poppins;color:#F0383E">3h30</p><p class="mut" style="font-size:14px;margin-top:6px">economizadas por dia, em média</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="duvidas" class="band" style="border-top:1px solid #1E1E24">
+<div class="narrow">
+<p class="eyebrow center">Dúvidas frequentes</p>
+<h2 class="center" style="margin-bottom:40px">Antes de você perguntar</h2>
+<div style="display:flex;flex-direction:column;gap:12px">
+<details><summary>Qual a diferença para usar o ChatGPT ou um pacote de prompts?</summary><p>Prompt e chat respondem quando você pergunta. Aqui o Claude age: procura os editais, manda no WhatsApp do cliente, marca no Google Agenda e atualiza o seu sistema, sozinho e no horário que você escolher.</p></details>
+<details><summary>Preciso saber programar?</summary><p>Não. Tudo é feito conversando com o Claude em português e instalando arquivos prontos. As aulas mostram cada passo.</p></details>
+<details><summary>Que plano do Claude eu preciso?</summary><p>Um plano pago do Claude (Pro ou superior). A assinatura é feita direto com a Anthropic e não está incluída no curso.</p></details>
+<details><summary>Serve para quem licita só para a própria empresa?</summary><p>Serve. Você configura a sua empresa como se fosse um cliente e recebe as oportunidades no seu WhatsApp, com agenda, certidões e habilitação organizadas do mesmo jeito.</p></details>
+<details><summary>Preciso deixar o computador ligado?</summary><p>Sim, nos horários das rotinas, com o Claude aberto e o WhatsApp Web conectado.</p></details>
+<details><summary>Preciso de algum outro serviço pago?</summary><p>Para a busca você usa um portal de busca de editais da sua preferência. As aulas mostram o ambiente completo.</p></details>
+<details><summary>Onde ficam os dados dos meus clientes?</summary><p>Na sua pasta de trabalho, no seu computador, e na sua conta. Nada fica com o TimeLicita AI.</p></details>
+<details><summary>A análise de habilitação substitui um advogado?</summary><p>Não. Ela faz o trabalho pesado de leitura e conferência, e você revisa antes de protocolar. Em casos de risco alto, a revisão jurídica continua recomendada.</p></details>
+<details><summary>Como funciona a instalação ao vivo?</summary><p>Depois da compra, a gente marca um horário pelo WhatsApp. Numa chamada de cerca de 1h30, com tela compartilhada, eu instalo o sistema e as skills, configuro os seus clientes, as buscas e o Google Agenda, e tiro as suas dúvidas na hora.</p></details>
+<details><summary>Por quanto tempo tenho acesso?</summary><p>Para sempre. O acesso é vitalício: você assiste e revê as aulas quantas vezes quiser.</p></details>
+<details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso pela própria Hotmart e receba 100% do valor de volta.</p></details>
+<details><summary>Vou ser empurrado para comprar mais coisa depois?</summary><p>Não. O curso já vem completo, com o sistema, as skills, as rotinas e os 2 bônus. A única opção a mais é a instalação ao vivo, que você escolhe na hora da compra.</p></details>
+</div>
+<div class="card" style="margin-top:32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px">
+<div><h3 style="margin-bottom:4px">Ainda tem dúvida?</h3><p class="mut">Me chama no WhatsApp que eu respondo pessoalmente.</p></div>
+<a href="https://wa.me/5562991788032?text=Ol%C3%A1%2C%20Robson!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20TimeLicita%20AI." class="btn" style="background:#1F8F4E">(62) 99178-8032</a>
+</div>
+</div>
+</section>
+
+<!-- CTA FINAL -->
+<section style="background:var(--red)">
+<div class="narrow center" style="padding-top:80px;padding-bottom:80px">
+<h2 style="color:#fff;margin-bottom:16px">Na próxima segunda, às 7h, a busca pode rodar sozinha.</h2>
+<p style="color:#FFE3E4;font-size:19px;margin-bottom:34px">Ou você pode abrir portal por portal de novo. Deixe o trabalho repetido com o Claude e cuide dos seus clientes.</p>
+<a href="#planos" class="btn" style="background:#fff;color:#C41E24">Escolher meu plano</a>
+</div>
+</section>
+
+<footer class="wrap center" style="padding-top:48px;padding-bottom:48px;font-size:13px;color:#6B6873">
+<p>TimeLicita AI · RBS Consultoria em Licitação · WhatsApp (62) 99178-8032</p>
+<p style="margin-top:8px">O TimeLicita AI é um curso independente e não tem vínculo com a Anthropic, a Meta ou o Google. Claude, WhatsApp e Google Agenda são marcas de seus respectivos donos.</p>
 </footer>
 
-</div>
+<div class="sticky"><div class="wrap">
+<p style="font-size:14px;color:var(--soft)"><span class="hide-sm">Preço de lançamento · </span><strong style="color:#fff;font:800 18px Poppins">R$ 397,90</strong> <span class="hide-sm">ou 12x</span></p>
+<a href="#planos" class="btn">Quero minha vaga</a>
+</div></div>
 
 </body>
 </html>
