@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TimeLicita AI — Robô de lances e assessoria de licitação no automático</title>
+<meta name="claude:search" content="Página de vendas do curso TimeLicita AI, que monta com o Claude uma assessoria de licitação que busca editais, avisa clientes no WhatsApp e marca a agenda, com robô de lances incluso. Visual escuro com grade, brilho e rastro neon vermelho que segue o mouse, vídeo vertical, cards dos 5 sistemas com telas, terminal animado, oferta e perguntas frequentes. Landing page de curso online.">
+<meta name="description" content="Curso TimeLicita AI: robô de lances incluso e uma assessoria de licitação que busca editais, avisa o cliente no WhatsApp e marca a agenda. R$ 397,90, pagamento único.">
+<link rel="icon" href="/logo.png">
+<link rel="canonical" href="https://timelicita.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TimeLicita AI — Robô de lances + sua assessoria no automático">
+<meta property="og:description" content="Robô de lances que disputa até o seu mínimo, mais uma assessoria com o Claude que busca editais, avisa o cliente no WhatsApp e confere a habilitação.">
+<meta property="og:url" content="https://timelicita.github.io/teste-lilas/">
+<meta property="og:image" content="https://timelicita.github.io/og-robo.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1E2025;--card:rgba(42,45,52,.8);--ln:rgba(167,139,250,.24);--ink:#F4F3F6;--mut:#B4B2BD;--soft:#CFCCD5;--red:#C6F135;--red2:#C4AAFF;--hd:Poppins,Inter,sans-serif;--mo:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+#grid{position:fixed;inset:0;z-index:-2;background-image:linear-gradient(rgba(167,139,250,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(167,139,250,.055) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(#000,rgba(0,0,0,.45))}
+#aura{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(45% 40% at 85% 8%,rgba(167,139,250,.17),transparent 70%),radial-gradient(40% 35% at 5% 60%,rgba(167,139,250,.08),transparent 70%)}
+#trail{position:fixed;inset:0;z-index:50;pointer-events:none}
+h1,h2,h3{font-family:var(--hd);margin:0;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,52px);line-height:1.08;font-weight:800}
+h3{font-size:21px;line-height:1.25;font-weight:700}
+p{margin:0}a{color:var(--red2)}img{max-width:100%;display:block}
+.mono{font-family:var(--mo)}.small{font-size:13px}.mut{color:var(--mut)}
+.wrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px}
+.sec{padding-top:120px;padding-bottom:40px}
+.kick{font:500 14px var(--mo);color:var(--red2);margin-bottom:16px}
+.glow{color:var(--red2);text-shadow:0 0 18px rgba(167,139,250,.65),0 0 46px rgba(167,139,250,.3)}
+.box{position:relative;isolation:isolate;background:var(--card);border:1px solid var(--ln);border-radius:18px;box-shadow:0 0 0 1px rgba(167,139,250,.06),0 0 22px rgba(167,139,250,.06);transition:box-shadow .25s,border-color .25s}
+.box:hover{border-color:rgba(167,139,250,.55);box-shadow:0 0 0 1px rgba(167,139,250,.35),0 0 34px rgba(167,139,250,.18)}
+.neon{border-color:rgba(167,139,250,.6);box-shadow:0 0 0 1px rgba(167,139,250,.45),0 0 28px rgba(167,139,250,.22),inset 0 0 40px rgba(167,139,250,.04)}
+.box::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:radial-gradient(520px circle at var(--mx,50%) var(--my,50%),rgba(167,139,250,.13),transparent 45%);opacity:0;transition:opacity .35s}
+.box::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;background:radial-gradient(300px circle at var(--mx,50%) var(--my,50%),rgba(214,196,255,.95),transparent 55%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .35s}
+.box:hover::before,.box:hover::after{opacity:1}
+.btn{--tx:0px;--ty:0px;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font:700 17px var(--hd);padding:18px 30px;border-radius:12px;min-height:52px;box-shadow:0 0 0 1px rgba(196,170,255,.6),0 0 34px rgba(167,139,250,.4);transform:translate(var(--tx),var(--ty));transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .2s,background .2s,color .2s}
+.btn:hover{color:#fff;transform:translate(var(--tx),calc(var(--ty) - 2px));box-shadow:0 0 0 1px var(--red2),0 0 56px rgba(167,139,250,.6)}
+.btn:active{transform:translate(var(--tx),var(--ty)) scale(.97)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px rgba(167,139,250,.4)}
+.btn.ghost:hover{color:var(--red2);box-shadow:inset 0 0 0 1px var(--red2),0 0 24px rgba(167,139,250,.22)}
+.btn.sm{padding:11px 18px;min-height:0;font-size:15px;border-radius:10px;white-space:nowrap}
+.chip{display:inline-block;font:500 14px Inter;color:#DCD9E0;padding:7px 14px;border:1px solid rgba(167,139,250,.25);border-radius:999px;background:rgba(167,139,250,.05);transition:color .2s,border-color .2s,background .2s,transform .2s}
+.chip:hover{color:var(--red2);border-color:rgba(167,139,250,.6);background:rgba(167,139,250,.1);transform:translateY(-2px)}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block}
+.rv{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}.rv.rv-l{transform:translateX(-34px)}.rv.rv-l.in{transform:none}
+:focus-visible{outline:2px solid var(--red2);outline-offset:3px;border-radius:8px}
+[data-tilt]{transform-style:preserve-3d;will-change:transform}
+@media (max-width:700px){.sec{padding-top:80px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}#trail,.cring{display:none}.btn,.wa,.btt{transform:none!important}}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:70;border-bottom:1px solid transparent;transition:background .35s,border-color .35s}
+.nav.scrolled{background:rgba(30,32,37,.78);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border-bottom-color:var(--ln)}
+.navin{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px;transition:height .35s}
+.nav.scrolled .navin{height:64px}
+.brand img{height:30px;width:auto}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links>a,.dd>button{white-space:nowrap;display:flex;align-items:center;gap:7px;color:#CFCCD5;text-decoration:none;font:500 15px Inter,sans-serif;padding:9px 14px;border-radius:10px;background:none;border:0;cursor:pointer;transition:color .2s,background .2s}
+.nav-links>a:hover,.dd>button:hover,.dd.open>button,.nav-links>a.cur{color:var(--red2);background:rgba(167,139,250,.08)}
+.navcta{display:flex;align-items:center;gap:10px}
+.navprog{position:absolute;left:0;bottom:-1px;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--red);box-shadow:0 0 10px var(--red);pointer-events:none}
+.dd{position:relative}.dd>button svg{transition:transform .25s}.dd.open>button svg{transform:rotate(180deg)}
+.ddm{position:absolute;top:calc(100% + 12px);left:50%;width:540px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;padding:10px;background:#25282E;border:1px solid var(--ln);border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.65),0 0 30px rgba(167,139,250,.12);opacity:0;visibility:hidden;transform:translate(-50%,-8px);transition:opacity .22s,transform .22s,visibility .22s}
+.dd.open .ddm{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.ddm a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:14.5px;line-height:1.3;transition:background .15s,color .15s,transform .15s}
+.ddm a b{flex:none;font:500 12px var(--mo);color:var(--red2);width:22px}
+.ddm a:hover,.ddm a:focus-visible{background:rgba(167,139,250,.1);color:var(--red2);transform:translateX(3px)}
+.menu-btn{display:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--ln);background:rgba(167,139,250,.05);flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
+.menu-btn span{width:18px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav.menu-open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav.menu-open .menu-btn span:nth-child(2){opacity:0}
+.nav.menu-open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:980px){
+ .menu-btn{display:flex}
+ .nav-links{position:absolute;top:calc(100% + 8px);left:12px;right:12px;flex-direction:column;align-items:stretch;gap:2px;padding:10px;background:#25282E;border:1px solid var(--ln);border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.7);max-height:calc(100vh - 100px);overflow:auto;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .22s,transform .22s,visibility .22s}
+ .nav.menu-open .nav-links{opacity:1;visibility:visible;transform:none}
+ .nav-links>a,.dd>button{width:100%;justify-content:space-between;padding:13px 14px;font-size:16px}
+ .ddm{position:static;width:auto;transform:none!important;grid-template-columns:minmax(0,1fr);box-shadow:none;border:0;background:rgba(167,139,250,.04);display:none;opacity:1;visibility:visible;padding:4px}
+ .dd.open .ddm{display:grid}
+}
+@media (max-width:480px){.brand img{height:24px}.btn.sm{padding:10px 13px;font-size:14px}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;padding-top:70px;padding-bottom:60px}
+.hero h1{font-size:clamp(40px,5.2vw,70px);line-height:1.04;font-weight:800;min-height:3.15em}
+.caret{display:inline-block;width:.07em;height:.85em;background:var(--red);margin-left:5px;vertical-align:-.06em;box-shadow:0 0 14px var(--red);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.win .bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--ln)}
+.live{margin-left:auto;font:500 13px var(--mo);color:var(--red2);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 10px var(--red);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.3}}
+.vwin{overflow:hidden;max-width:620px;margin-left:auto;width:100%}
+.vstage{position:relative;aspect-ratio:16/9;background:#25282E}
+.vstage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.vsom{margin-left:4px;background:var(--red);color:#fff;border:0;border-radius:999px;padding:6px 14px;font:600 13px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+@media (max-width:700px){.vstage{aspect-ratio:4/5}}
+.vplay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:28%;gap:14px;border:0;cursor:pointer;color:var(--ink);background:linear-gradient(rgba(30,32,37,0) 40%,rgba(30,32,37,.75));font:inherit;transition:opacity .35s}
+.vplay .pb{width:84px;height:84px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(167,139,250,.16),0 0 50px rgba(167,139,250,.55);transition:transform .25s}
+.vplay:hover .pb{transform:scale(1.07)}
+.vplay .pb::after{content:"";margin-left:6px;border-style:solid;border-width:15px 0 15px 25px;border-color:transparent transparent transparent #fff}
+.vplay .vt{font:700 19px/1.2 var(--hd);text-align:center;text-shadow:0 2px 20px rgba(0,0,0,.8);padding:0 18px}
+.vplay .vs{font:500 13px var(--mo);color:var(--red2)}
+.vwin.playing .vplay{opacity:0;pointer-events:none}
+@media (max-width:900px){.hero{display:flex;flex-direction:column;gap:0;padding-top:36px}.hero>div:first-child{display:contents}.hero .kick{order:1}.hero h1{order:2;min-height:0}.hero .hdesc{order:3;font-size:18px!important;margin:18px 0 22px!important}#demo{order:4;margin-bottom:26px;width:100%}.hero .hchips{display:none!important}.hero .hbtns{order:5}.hero .htrust{order:6}.hero .hdemo{display:none}.vwin{margin:0 auto;max-width:560px}}
+
+/* antes/hoje */
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:14px}
+.pair>div{padding:22px 26px}.pair>div+div{border-left:1px solid var(--ln)}
+.pair .t{font:500 13px var(--mo);margin-bottom:6px}.pair .no{color:#A5A2AE}.pair .yes{color:var(--red2)}
+@media (max-width:700px){.pair{grid-template-columns:minmax(0,1fr)}.pair>div+div{border-left:0;border-top:1px solid var(--ln)}}
+
+/* sistemas */
+.ags{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.ag{padding:28px;display:flex;flex-direction:column;gap:14px}
+.ag .dor{font-style:italic;color:#DDD0FA;border-left:2px solid var(--red);padding-left:12px;font-size:15.5px}
+.shotwrap{border-radius:10px;overflow:hidden;border:1px solid rgba(167,139,250,.38);box-shadow:0 0 26px rgba(167,139,250,.16);background:#25282E;aspect-ratio:16/10;transition:box-shadow .35s,border-color .35s}
+.shotwrap img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.shotwrap{position:relative}.shotwrap .real{position:absolute;left:10px;top:10px;z-index:2;font:600 12px var(--mo);background:var(--red);color:#fff;padding:3px 9px;border-radius:999px}
+.shotwrap.fitc{background:#0b141a}.shotwrap.fitc img{object-fit:contain;object-position:center}
+.ag:hover .shotwrap,.split:hover .shotwrap{border-color:rgba(167,139,250,.75);box-shadow:0 0 36px rgba(167,139,250,.3)}
+.ag:hover .shotwrap img,.split:hover .shotwrap img{transform:scale(1.04)}
+.ag ol{list-style:none;margin:0;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.07);display:flex;flex-direction:column;gap:10px}
+.ag ol li{display:flex;gap:12px;font-size:15px;color:#D3D0D8;transition:color .2s,transform .2s}
+.ag ol li:hover{color:var(--ink);transform:translateX(4px)}
+.ag ol li b{flex:none;width:24px;height:24px;border-radius:50%;border:1px solid var(--red);color:var(--red2);font:500 12px/22px var(--mo);text-align:center;box-shadow:0 0 8px rgba(167,139,250,.3);transition:background .2s,color .2s}
+.ag ol li:hover b{background:var(--red);color:#fff}
+.ag:last-child:nth-child(odd){grid-column:1/-1}
+@media (min-width:861px){.ag:last-child:nth-child(odd){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);column-gap:32px;align-content:start}.ag:last-child:nth-child(odd)>.shotwrap{grid-column:2;grid-row:1/span 8;align-self:center}}
+@media (max-width:700px){.ag{padding:22px;gap:12px}.ag .how{display:flex;justify-content:space-between;align-items:center;cursor:pointer;padding:10px 0 0;border-top:1px solid rgba(255,255,255,.07);user-select:none}.ag .how::after{content:"+ ver passos";color:var(--red2)}.ag.open .how::after{content:"– fechar"}.ag ol{display:none;border-top:0;padding-top:4px}.ag.open ol{display:flex}.shotwrap{aspect-ratio:16/9}}
+@media (max-width:860px){.ags{grid-template-columns:minmax(0,1fr)}}
+
+/* rotina / terminal */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding:clamp(28px,5vw,56px)}
+@media (max-width:900px){.split{grid-template-columns:minmax(0,1fr)}}
+
+/* provas */
+.proofs{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px}
+.proofs figure{margin:0;padding:18px;display:flex;flex-direction:column;gap:12px}
+.proofs figure img{border-radius:10px;border:1px solid rgba(255,255,255,.08);margin:0 auto}
+.proofs figcaption{font:500 13px var(--mo);color:var(--mut)}
+.proofs .col{display:flex;flex-direction:column;gap:20px}
+@media (max-width:760px){.proofs{grid-template-columns:minmax(0,1fr)}}
+
+/* para quem / curso / passos */
+.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.fit ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}.fit li{display:flex;gap:12px;transition:transform .2s}.fit li:hover{transform:translateX(4px)}.fit li span{flex:none;font:700 15px var(--mo)}
+@media (max-width:760px){.fit{grid-template-columns:minmax(0,1fr)}}
+.mods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.mod{padding:24px;display:flex;flex-direction:column;gap:10px}
+.mod .n{font:700 44px/1 var(--hd);color:var(--red2);text-shadow:0 0 18px rgba(167,139,250,.45)}
+@media (max-width:980px){.mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.mods{grid-template-columns:minmax(0,1fr)}}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.steps .box{padding:22px}.steps .n{font:700 15px var(--mo);color:var(--red2);margin-bottom:8px}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* quem */
+.who{display:grid;grid-template-columns:240px minmax(0,1.2fr) minmax(0,.9fr);gap:clamp(24px,3.5vw,48px);align-items:center;padding:clamp(28px,5vw,52px)}
+.who .ph{width:240px;height:300px;object-fit:cover;object-position:center top;border-radius:16px;border:1px solid rgba(167,139,250,.45);box-shadow:0 0 30px rgba(167,139,250,.2)}
+.stats{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.stat{display:flex;align-items:baseline;gap:16px;padding:16px 20px;border:1px solid var(--ln);border-radius:14px;background:rgba(30,32,37,.45)}
+.stat b{font:700 clamp(28px,3vw,38px)/1 var(--hd);color:var(--red2);text-shadow:0 0 18px rgba(167,139,250,.45);white-space:nowrap}
+.stat span{color:#CFCCD5;font-size:15px}
+.who .stat{flex-direction:column;align-items:flex-start;gap:6px}
+@media (max-width:980px){.who{grid-template-columns:minmax(0,1fr)}.who .ph{width:200px;height:250px}}
+
+/* oferta */
+.offer{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);overflow:hidden}
+.offer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:13px}
+.offer li{display:flex;gap:12px;transition:transform .2s}.offer li:hover{transform:translateX(4px)}.offer li>span{flex:none;color:var(--red2);font:700 15px var(--mo)}
+.offer .bn{font:600 11px var(--mo);color:#fff;background:var(--red);border-radius:6px;padding:2px 7px;margin-right:6px;vertical-align:2px}
+@media (max-width:860px){.offer{grid-template-columns:minmax(0,1fr)}.offer>div+div{border-left:0!important;border-top:1px solid var(--ln)}}
+.inst{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;padding:clamp(24px,4vw,36px);margin-top:20px}
+.inst ul{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 20px;font-size:15px;color:#D3D0D8}
+.inst li::before{content:"✓ ";color:var(--red2);font-family:var(--mo)}
+@media (max-width:760px){.inst{grid-template-columns:minmax(0,1fr)}.inst ul{grid-template-columns:minmax(0,1fr)}}
+
+/* faq */
+details{border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:18px 22px;background:var(--card);transition:border-color .2s}
+details:hover{border-color:rgba(167,139,250,.45)}details[open]{border-color:var(--ln)}
+summary{cursor:pointer;list-style:none;font:600 17.5px var(--hd);display:flex;justify-content:space-between;gap:16px;transition:color .2s}
+summary:hover{color:var(--red2)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--red2);font:500 22px var(--mo);line-height:1;transition:transform .3s}
+details[open] summary::after{content:"–";transform:rotate(180deg)}
+details p{margin-top:12px;color:#CFCCD5}
+
+/* flutuantes */
+.btt,.wa{--tx:0px;--ty:0px}
+.wa{transform:translate(var(--tx),var(--ty));transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .2s,bottom .35s}
+.wa:hover{box-shadow:0 8px 40px rgba(37,211,102,.65)!important}
+.btt{position:fixed;right:28px;bottom:98px;z-index:60;width:48px;height:48px;border-radius:50%;border:0;padding:0;cursor:pointer;color:var(--red2);background:rgba(37,40,46,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 0 20px rgba(167,139,250,.18);opacity:0;visibility:hidden;transform:translate(var(--tx),calc(var(--ty) + 14px));transition:opacity .3s,visibility .3s,transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .2s}
+.btt.show{opacity:1;visibility:visible;transform:translate(var(--tx),var(--ty))}
+.btt:hover{box-shadow:0 0 30px rgba(167,139,250,.5)}
+.btt svg{width:100%;height:100%;display:block}
+.btt .trk{fill:none;stroke:rgba(167,139,250,.2);stroke-width:2.5}
+.btt .prg{fill:none;stroke:var(--red);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:131.95;stroke-dashoffset:131.95;transform:rotate(-90deg);transform-origin:center;filter:drop-shadow(0 0 4px var(--red))}
+@media (max-width:700px){.btt{right:19px;bottom:76px;width:44px;height:44px}.wa{width:50px!important;height:50px!important;right:14px!important;bottom:14px!important}}
+.cring{position:fixed;left:0;top:0;z-index:80;width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;border:1.5px solid rgba(196,170,255,.8);pointer-events:none;opacity:0;transition:width .25s,height .25s,margin .25s,background .25s,border-color .25s,opacity .3s}
+.cring.on{opacity:1}
+.cring.hov{width:62px;height:62px;margin:-31px 0 0 -31px;background:rgba(167,139,250,.09);border-color:var(--red2)}
+.cring.down{width:26px;height:26px;margin:-13px 0 0 -13px}
+@media (hover:none),(pointer:coarse){.cring{display:none}}
+footer img{transition:filter .3s}footer img:hover{filter:drop-shadow(0 0 12px rgba(167,139,250,.6))}
+</style>
+<style id="lilas">.btn,.btn:hover,.vsom,.shotwrap .real,.offer .bn,.robo .vid .tag,#ckb .ok,.ag ol li:hover b{color:#17181C!important}
+.btn{box-shadow:0 0 0 1px rgba(198,241,53,.55),0 0 30px rgba(198,241,53,.22)!important}.btn:hover{box-shadow:0 0 0 1px #C6F135,0 0 46px rgba(198,241,53,.4)!important}
+.robo .vid .tag::before{background:#17181C!important}[style*="background:var(--red);color:#fff"]{color:#17181C!important}.btn.ghost,.btn.ghost:hover{color:#F4F3F6!important;box-shadow:0 0 0 1px rgba(167,139,250,.6)!important}.offer p.glow{color:#C6F135;text-shadow:0 0 18px rgba(198,241,53,.4)}.vplay .pb::after{border-color:transparent transparent transparent #17181C!important}</style></head>
+<body id="top">
+<div id="grid"></div><div id="aura"></div><canvas id="trail" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+<div class="wrap navin">
+<a href="#top" class="brand" aria-label="TimeLicita AI, voltar ao topo"><img src="/logo-nav.webp" alt="TimeLicita AI"></a>
+<nav class="nav-links" id="navlinks" aria-label="Seções da página">
+<div class="dd" id="dd"><button type="button" aria-expanded="false" aria-controls="ddm">Sistemas <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+<div class="ddm" id="ddm"><a href="#sis-01"><b>01</b>Radar de Oportunidades</a><a href="#sis-02"><b>02</b>Auditor de Habilitação</a><a href="#sis-03"><b>03</b>Controle de Certidões</a><a href="#sis-04"><b>04</b>Agenda Blindada</a><a href="#sis-05"><b>05</b>Relatório no Automático</a><a href="#robo"><b>▶</b>Robô de Lances</a><a href="#docs"><b>+</b>Documentos do dia a dia</a></div></div>
+<a href="#robo">Robô de lances</a>
+<a href="#rotina">Busca automática</a>
+<a href="#paraquem">Para quem é</a>
+<a href="#curso">O curso</a>
+<a href="#duvidas">Dúvidas</a>
+</nav>
+<div class="navcta"><a href="#oferta" class="btn sm" data-mag>Quero por R$ 397,90</a>
+<button type="button" class="menu-btn" id="menubtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button></div>
+</div>
+<i class="navprog" id="navprog"></i>
+</header>
+
+<!-- HERO -->
+<section class="wrap hero">
+<div class="rv in">
+<p class="kick">● Feito por assessor, para assessorias e analistas de licitação</p>
+<h1><span id="tw">Robô&nbsp;de&nbsp;lances + sua assessoria no automático.</span><span class="caret" aria-hidden="true"></span></h1>
+<p class="hdesc" style="font-size:20px;color:#CFCCD5;margin:24px 0;max-width:620px"><b style="color:var(--ink)">O robô disputa por você</b>, item por item, até o seu mínimo. <b style="color:var(--ink)">O Claude cuida do resto:</b> busca os editais, avisa o cliente no WhatsApp, marca a agenda e confere a habilitação.</p>
+<div class="hbtns" style="display:flex;flex-wrap:wrap;gap:14px">
+<a href="#oferta" class="btn" data-mag>Quero o robô + a assessoria</a>
+<a href="#robo" class="btn ghost" data-mag>Como o robô funciona</a>
+</div>
+<p class="mono mut small htrust" style="margin-top:18px">Criado por quem já ganhou +R$ 40 mi em contratos públicos · garantia de 7 dias</p>
+</div>
+<div id="demo"><div class="box neon win vwin rv in" id="vwin">
+<div class="bar"><span class="dot" style="background:#FF5F57"></span><span class="dot" style="background:#FEBC2E"></span><span class="dot" style="background:#28C840"></span><span class="live">disputa real</span><button type="button" class="vsom" id="vsom">🔊 Ouvir</button></div>
+<div class="vstage">
+<video id="vid" poster="/robo-gancho.webp" muted loop autoplay playsinline controls preload="auto" aria-label="Robô de lances enviando três lances em 4,7 segundos e o lance final no mínimo cadastrado, numa disputa real no Portal de Compras Públicas, com os dados das empresas ocultos"><source src="/robo-gancho-cel.mp4" type="video/mp4" media="(max-width:700px)"><source src="/robo-gancho.mp4" type="video/mp4"></video>
+</div>
+<script>
+{const v=document.getElementById('vid'),b=document.getElementById('vsom');if(matchMedia('(max-width:700px)').matches)v.poster='/robo-gancho-cel.webp';
+// sem som, começa perto do primeiro lance; com som, volta ao início da narração
+const ini=()=>{if(v.muted)v.currentTime=6.5};if(v.readyState)ini();else v.addEventListener('loadedmetadata',ini,{once:true});
+b.addEventListener('click',()=>{v.muted=false;v.currentTime=0;v.play()});
+v.addEventListener('volumechange',()=>{b.hidden=!v.muted})}
+</script>
+</div></div>
+</section>
+
+<!-- ONDE FUNCIONA -->
+<section id="onde" class="wrap" style="padding-top:30px">
+<h2 class="rv" style="font-size:clamp(24px,3vw,34px);margin-bottom:22px">Onde cada parte funciona</h2>
+<div class="fit">
+<div class="box rv" style="padding:26px 28px"><p class="kick" style="margin-bottom:10px">No Google Chrome</p><h3>Robô de lances</h3><p class="mut" style="margin-top:8px">É uma extensão do Chrome. Você instala uma vez, e ela trabalha dentro da sala de disputa do portal.</p></div>
+<div class="box rv" style="padding:26px 28px"><p class="kick" style="margin-bottom:10px">No Claude</p><h3>Assessoria no automático</h3><p class="mut" style="margin-top:8px"><b style="color:var(--ink)">Você precisa ter o aplicativo do Claude instalado no seu computador</b> (Windows ou Mac), com um plano pago. As aulas mostram a instalação passo a passo.</p></div>
+</div>
+</section>
+
+<!-- ROBÔ DE LANCES -->
+<style>
+.robo{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;padding:clamp(26px,4.5vw,52px)}
+.robo .vid{position:relative;border-radius:12px;overflow:hidden;border:1px solid rgba(167,139,250,.5);box-shadow:0 0 40px rgba(167,139,250,.25);background:#25282E;aspect-ratio:900/694}
+.robo .vid video{width:100%;height:100%;object-fit:cover;display:block}
+.robo .vid .tag{position:absolute;left:10px;top:10px;font:600 12px var(--mo);background:var(--red);color:#fff;padding:4px 10px;border-radius:999px;display:flex;gap:6px;align-items:center}
+.robo .vid .tag::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.2s infinite}
+.feats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px 28px}
+.feats li{display:flex;gap:12px;color:#D3D0D8;font-size:15.5px}
+.feats li b{flex:none;width:26px;height:26px;border-radius:8px;background:rgba(167,139,250,.15);border:1px solid rgba(167,139,250,.5);color:var(--red2);font:700 13px/24px var(--mo);text-align:center}
+.feats li strong{color:var(--ink)}
+.modos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+#portais{padding:clamp(22px,3vw,32px);margin-top:20px}#portais h3{font-size:clamp(21px,2.4vw,26px)}#portais ul{list-style:none;margin:18px 0 16px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}#portais li{display:flex;align-items:center;gap:9px;padding:11px 13px;border:1px solid rgba(167,139,250,.4);border-radius:10px;background:rgba(167,139,250,.06);font-weight:600;font-size:15px;line-height:1.25}#portais li::before{content:"✓";color:var(--red2);font-family:var(--mo)}#portais p{font-size:15px}
+@media (max-width:1000px){#portais ul{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (max-width:700px){#portais ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#portais{padding:20px 16px}#portais li{padding:10px 9px;font-size:13.5px;gap:6px}#portais li:last-child:nth-child(odd){grid-column:1/-1}}
+.modos .box{padding:20px}.modos h3{font-size:18px;margin-bottom:6px}.modos p{font-size:15px}
+@media (max-width:900px){.robo{grid-template-columns:minmax(0,1fr)}.modos{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="robo" class="sec wrap">
+<p class="kick rv">⚡ Incluso no curso, sem pagar a mais</p>
+<h2 class="rv" style="margin-bottom:16px;max-width:980px">3 pregões abertos, 40 itens na tela. <span class="glow">Você define o mínimo, o robô disputa.</span></h2>
+<p class="rv mut" style="margin-bottom:36px;font-size:18px;max-width:780px">Ele acompanha a sala de disputa e dá os lances por você, no segundo certo.</p>
+<div class="box neon robo rv">
+<ul class="feats">
+<li><b>1</b><span><strong>Cobre o 1º colocado sozinho</strong>, com o intervalo mínimo de lance que ele lê na tela do portal.</span></li>
+<li><b>2</b><span><strong>Nunca passa do seu mínimo.</strong> É o valor da planilha da proposta, item por item.</span></li>
+<li><b>3</b><span><strong>Briga pela melhor posição.</strong> Se o 1º lugar passar do mínimo, ele luta pelo 2º, pelo 3º e assim por diante.</span></li>
+<li><b>4</b><span><strong>Vários itens ao mesmo tempo</strong>, sem você cobrir lance por lance.</span></li>
+<li><b>5</b><span><strong>Parada de emergência</strong> com um atalho (Alt + Shift + P), em qualquer tela.</span></li>
+</ul>
+</div>
+<div class="modos">
+<div class="box rv"><h3>Sugerir</h3><p class="mut">O robô calcula e mostra o lance; você confirma cada um. Ideal para começar.</p></div>
+<div class="box rv"><h3>Automático</h3><p class="mut">O robô dá e confirma os lances sozinho, até o mínimo. Uso por sua conta e risco.</p></div>
+<div class="box rv"><h3>Treino</h3><p class="mut">Um simulador de disputa para testar antes do dia. Nenhum lance ali é real.</p></div>
+</div>
+<div id="portais" class="box rv">
+<h3>Em quais portais o robô funciona</h3>
+<ul><li>Compras.gov.br</li><li>Licitações-e (BB)</li><li>BLL Compras</li><li>BNC</li><li>Licitanet</li><li>Licitar Digital</li><li>Portal de Compras Públicas</li><li>BBMNET</li><li>Compras BR</li><li>Licita Mais Brasil</li><li>Sislog (Goiás)</li><li>Banrisul</li><li>SCPI / Fiorilli</li><li>eLicita (IPM)</li><li>SlicX</li></ul>
+<p class="mut">Usa outro? É só ensinar a tela ao robô.</p>
+</div>
+<p class="mut small rv" style="margin-top:14px">Login, captcha e negociação com o pregoeiro ficam sempre com você. Alguns portais e editais proíbem ferramentas de automação: confira o edital e o regulamento do portal antes de cada disputa. O vídeo no topo da página mostra uma disputa real, com os dados das empresas ocultos.</p>
+<div class="rv" style="text-align:center;margin-top:40px"><a href="#oferta" class="btn" data-mag>Quero o robô + o curso por R$ 397,90</a><p class="mono mut small" style="margin-top:12px">robô incluso · pagamento único · garantia de 7 dias</p></div>
+</section>
+
+<!-- BUSCA NO AUTOMÁTICO -->
+<section id="rotina" class="sec wrap">
+<p class="kick rv">E antes da disputa</p>
+<h2 class="rv" style="margin-bottom:14px;max-width:960px">Veja o Claude trabalhando: <span class="glow">do edital ao grupo do cliente, no automático.</span></h2>
+<p class="rv mut" style="margin-bottom:36px;font-size:18px;max-width:760px">Você cadastra cada cliente uma vez, com o produto, a região e o valor que ele atende, e escolhe o horário. O Claude busca, analisa e envia. Você confere e decide.</p>
+<figure class="box neon win rv" style="margin:0">
+<div class="bar"><span class="dot" style="background:#FF5F57"></span><span class="dot" style="background:#FEBC2E"></span><span class="dot" style="background:#28C840"></span><span class="live">Claude trabalhando</span></div>
+<video id="vclaude" poster="/assessoria-claude.webp" src="/assessoria-claude.mp4" muted loop playsinline controls preload="metadata" style="display:block;width:100%;aspect-ratio:16/9;background:#1E2025" aria-label="Gravação de tela: o Claude pesquisa editais no PNCP, confere itens e valores, baixa os documentos e envia cada oportunidade com o PDF no grupo do WhatsApp"></video>
+</figure>
+<p class="mut small" style="margin-top:10px">Gravação de tela acelerada, do PNCP ao WhatsApp. No vídeo, a busca é por talheres no RS, em SC e no PR.</p>
+
+<div id="sistemas" style="padding-top:80px">
+<h3 class="rv" style="font-size:clamp(24px,3vw,34px);margin-bottom:12px;max-width:900px">Por trás dessa rotina: <span class="glow">os mesmos 5 sistemas que eu uso todo dia com os meus clientes.</span></h3>
+<p class="rv mut" style="margin-bottom:36px;font-size:17px;max-width:780px">Os prints marcados como reais vieram dos grupos dos meus clientes, com nomes e telefones borrados. As outras telas usam dados de demonstração.</p>
+</div>
+<div class="ags">
+<article id="sis-01" class="ag box rv" data-tilt>
+<p class="kick">Sistema 01 · Busca</p><h3>Radar de Oportunidades</h3><p class="dor">"Passei a manhã procurando edital e não achei nada."</p><p class="mut">A busca de cada cliente roda sozinha, com o produto, a região e o valor que ele atende, e a oportunidade chega no grupo dele com o edital em PDF.</p>
+<div class="shotwrap fitc"><span class="real">print real</span><img src="/print-oportunidade.webp" alt="Oportunidade de licitação enviada no grupo do cliente no WhatsApp com o PDF do edital" loading="lazy"></div>
+<p class="mono mut small how">Como ele trabalha</p><ol><li><b>1</b>Lê o perfil de cada cliente</li><li><b>2</b>Procura os editais do nicho, da região e do valor</li><li><b>3</b>Baixa o edital ou o termo de referência</li><li><b>4</b>Manda no grupo do cliente, com o PDF</li></ol></article>
+<article id="sis-02" class="ag box rv" data-tilt>
+<p class="kick">Sistema 02 · Habilitação</p><h3>Auditor de Habilitação</h3><p class="dor">"Fui inabilitado por causa de um documento."</p><p class="mut">O edital inteiro confrontado com os documentos da empresa: o que está válido, o que vence e o que falta.</p>
+<div class="shotwrap"><img src="/tela-habilitacao.webp" alt="Checklist de análise de habilitação de um pregão com itens válidos, a vencer e faltando" loading="lazy"></div>
+<p class="mono mut small how">Como ele trabalha</p><ol><li><b>1</b>Lê edital, TR e anexos</li><li><b>2</b>Abre a pasta de documentos da empresa</li><li><b>3</b>Confere validade, índices e atestados</li><li><b>4</b>Entrega o checklist e as pegadinhas</li></ol></article>
+<article id="sis-03" class="ag box rv" data-tilt>
+<p class="kick">Sistema 03 · Certidões</p><h3>Controle de Certidões</h3><p class="dor">"A certidão venceu no dia do envio."</p><p class="mut">Conferência da validade das certidões de cada empresa e aviso antes de vencer, direto no seu sistema.</p>
+<div class="shotwrap"><img src="/tela-certidoes.webp" alt="Tela de certidões do sistema, com a validade de cada documento por empresa e alerta das que vencem" loading="lazy"></div>
+<p class="mono mut small how">Como ele trabalha</p><ol><li><b>1</b>Abre a pasta de certidões de cada cliente</li><li><b>2</b>Lê a validade de cada documento</li><li><b>3</b>Marca as vencidas e as que vencem em até 7 dias</li><li><b>4</b>Avisa você e atualiza o sistema</li></ol></article>
+<article id="sis-04" class="ag box rv" data-tilt>
+<p class="kick">Sistema 04 · Agenda</p><h3>Agenda Blindada</h3><p class="dor">"O cliente aceitou e ninguém marcou."</p><p class="mut">O que o cliente aceitou no grupo vai para o sistema e para o Google Agenda, com aviso antes da sessão.</p>
+<div class="shotwrap"><img src="/tela-google-agenda.webp" alt="Google Agenda com três pregões marcados na semana, com horário e portal" loading="lazy"></div>
+<p class="mono mut small how">Como ele trabalha</p><ol><li><b>1</b>Lê as respostas dos grupos</li><li><b>2</b>Registra a disputa aceita no sistema</li><li><b>3</b>Marca a sessão no Google Agenda</li><li><b>4</b>Avisa antes da disputa</li></ol></article>
+<article id="sis-05" class="ag box rv" data-tilt>
+<p class="kick">Sistema 05 · Relatório</p><h3>Relatório no Automático</h3><p class="dor">"Passo o fim de semana montando relatório."</p><p class="mut">Relatório semanal no grupo de cada cliente, toda segunda, mais a tela de desempenho no seu sistema.</p>
+<div class="shotwrap fitc"><span class="real">print real</span><img src="/print-relatorio-v2.webp" alt="Relatório semanal em PDF enviado no grupo do cliente" loading="lazy"></div>
+<p class="mono mut small how">Como ele trabalha</p><ol><li><b>1</b>Junta as oportunidades da semana</li><li><b>2</b>Soma o que foi aceito e disputado</li><li><b>3</b>Gera o relatório em PDF</li><li><b>4</b>Envia no grupo de cada cliente</li></ol></article>
+</div>
+<div id="docs" class="box rv" style="padding:24px 28px;margin-top:20px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center">
+<p class="kick" style="margin:0">+ Documentos do dia a dia</p>
+<p style="flex:1 1 420px;color:#D3D0D8">Declarações no papel timbrado, propostas a partir da planilha do edital e peças prontas para você revisar.</p>
+</div>
+<div class="rv" style="text-align:center;margin-top:44px"><a href="#oferta" class="btn" data-mag>Quero os 5 sistemas + o robô</a><p class="mono mut small" style="margin-top:12px">pagamento único · garantia de 7 dias</p></div>
+</section>
+
+<!-- 06 PARA QUEM -->
+<section id="paraquem" class="sec wrap">
+<p class="kick rv">Para quem é</p>
+<h2 class="rv" style="margin-bottom:42px">Você se reconhece <span class="glow">em qual lista?</span></h2>
+<div class="fit">
+<div class="box rv" style="padding:30px"><h3>É para você se…</h3><ul><li><span style="color:var(--red2)">✓</span>Você é assessor ou analista e cuida de mais de uma empresa</li><li><span style="color:var(--red2)">✓</span>Você perde horas por semana procurando edital para cada cliente</li><li><span style="color:var(--red2)">✓</span>Você quer atender mais clientes sem contratar mais gente</li><li><span style="color:var(--red2)">✓</span>Você já usa IA, mas ainda faz tudo no copia e cola</li><li><span style="color:var(--red2)">✓</span>Você está começando uma assessoria e quer nascer organizado</li></ul></div>
+<div class="box rv" style="padding:30px;border-color:rgba(255,255,255,.1)"><h3>Não é para você se…</h3><ul class="mut"><li><span style="color:#A5A2AE">✕</span>Licita só para a própria empresa e não atende clientes</li><li><span style="color:#A5A2AE">✕</span>Procura uma fórmula mágica para ganhar licitação sem trabalhar</li><li><span style="color:#A5A2AE">✕</span>Não quer assinar um plano pago do Claude</li><li><span style="color:#A5A2AE">✕</span>Não pode deixar o computador ligado nos horários das rotinas</li><li><span style="color:#A5A2AE">✕</span>Quer que a IA decida tudo sozinha, sem você revisar nada</li></ul></div>
+</div>
+<div class="rv" style="text-align:center;margin-top:44px"><a href="#oferta" class="btn" data-mag>Sou eu. Quero o TimeLicita AI</a><p class="mono mut small" style="margin-top:12px">acesso vitalício · garantia de 7 dias</p></div>
+</section>
+
+<!-- 07 CURSO -->
+<section id="curso" class="sec wrap">
+<p class="kick rv">O curso</p>
+<h2 class="rv" style="margin-bottom:16px">16 aulas, 4 etapas, <span class="glow">um passo de cada vez.</span></h2>
+<p class="rv mut" style="margin-bottom:42px;font-size:18px;max-width:780px">Aulas curtas e diretas, cada uma com material para baixar. Você assiste, faz junto e, no fim da etapa, já tem aquela parte funcionando.</p>
+<div class="mods">
+<div class="mod box rv"><p class="n">01</p><p class="mono mut small">Etapa 1 · 4 aulas</p><h3>Preparando o terreno</h3><p class="mut" style="font-size:15.5px">O jeito certo de pedir as coisas para o Claude, o ambiente pronto e a base que deixa a sua assessoria com cara de empresa.</p></div>
+<div class="mod box rv"><p class="n">02</p><p class="mono mut small">Etapa 2 · 2 aulas</p><h3>Seu sistema de gestão</h3><p class="mut" style="font-size:15.5px">O sistema com o seu nome, a sua cor e o seu logo, e cada tela explicada para o dia a dia.</p></div>
+<div class="mod box rv"><p class="n">03</p><p class="mono mut small">Etapa 3 · 6 aulas</p><h3>Assessoria no automático</h3><p class="mut" style="font-size:15.5px">Clientes, buscas, habilitação, rotinas, relatórios e documentos: os 5 sistemas ligados e rodando.</p></div>
+<div class="mod box rv"><p class="n">04</p><p class="mono mut small">Etapa 4 · 4 aulas</p><h3>Na prática</h3><p class="mut" style="font-size:15.5px">Um processo do começo ao fim, o que fazer quando algo der errado, o plano da primeira semana e a dica bônus.</p></div>
+</div>
+</section>
+
+<!-- QUEM -->
+<section id="quem" class="sec wrap">
+<div class="box neon who rv">
+<img class="ph" src="/robson.webp" alt="Robson Oliveira, assessor de licitações e criador do TimeLicita AI" loading="lazy">
+<div>
+<p class="kick">Quem ensina</p>
+<h2 style="margin-bottom:18px;font-size:clamp(28px,3.4vw,42px)">Prazer, eu sou o Robson. <span class="glow">Licito todo dia.</span></h2>
+<p style="color:#CFCCD5;margin-bottom:14px">Sou assessor de licitações e cuido de várias empresas ao mesmo tempo, de nichos diferentes: ótica, pneus, sinalização, alimentos, eventos culturais e software. Tudo o que está no curso é o que eu uso de verdade, todo dia, com esses clientes.</p>
+<p class="mut" style="margin-bottom:14px">Desenvolvi este sistema para resolver as dores que a gente tinha: horas conferindo habilitação, certidão vencida descoberta na última hora, sessão esquecida porque ninguém anotou.</p>
+<p style="color:#CFCCD5;border-left:2px solid var(--red);padding-left:12px;font-size:15.5px">O curso é feito em parceria com a <b style="color:var(--ink)">Rayane Dias</b>, do Time de Licitar (@timedelicitar).</p>
+</div>
+<div class="stats">
+<div class="stat"><b>+3 anos</b><span>de experiência em licitação</span></div>
+<div class="stat"><b>+R$ 40 mi</b><span>em contratos públicos ganhos</span></div>
+<div class="stat"><b>~3h30</b><span>economizadas por dia, em média</span></div>
+</div>
+</div>
+</section>
+
+<!-- DEPOIMENTOS: oculto até chegarem os reais. Para mostrar: copie o modelo abaixo para dentro da div "fit", um por depoimento, e apague a palavra "hidden" da section.
+<figure class="box rv" style="margin:0;padding:30px"><blockquote style="margin:0;color:#CFCCD5">TEXTO DO CLIENTE</blockquote><figcaption class="mono mut small" style="margin-top:16px">NOME · EMPRESA</figcaption></figure>
+-->
+<section id="depoimentos" class="sec wrap" hidden>
+<p class="kick rv">Depoimentos</p>
+<h2 class="rv" style="margin-bottom:42px">Quem já usa, <span class="glow">conta como foi.</span></h2>
+<div class="fit"></div>
+</section>
+
+<!-- 08 OFERTA -->
+<section id="oferta" class="sec wrap">
+<p class="kick rv">A oferta</p>
+<h2 class="rv" style="margin-bottom:42px">Custa menos do que <span class="glow">perder um contrato por centavos.</span></h2>
+<div class="box neon offer rv">
+<div style="padding:clamp(26px,4vw,44px)">
+<ul>
+<li><span>✓</span><p><span class="bn">INCLUSO</span><b style="color:var(--ink)">Robô de Lances automático:</b> extensão do Chrome que cobre o 1º colocado sozinho e nunca passa do seu mínimo, com tutorial em vídeo</p></li>
+<li><span>✓</span>16 videoaulas passo a passo (1h15), com material para baixar em cada aula</li>
+<li><span>✓</span>Sistema de gestão com a sua marca: agenda, credenciais, certidões, contratos e desempenho</li>
+<li><span>✓</span>Os 5 sistemas prontos para instalar no seu Claude: busca, habilitação, certidões, agenda e relatório</li>
+<li><span>✓</span>Rotinas automáticas prontas, com WhatsApp e Google Agenda</li>
+<li><span>✓</span>Exemplos de busca de nichos diferentes, para configurar cada cliente</li>
+<li><span>✓</span><p><span class="bn">BÔNUS</span>Pacote Jurídico Pronto: seis modelos editáveis para os momentos mais tensos da licitação</p></li>
+<li><span>✓</span><p><span class="bn">BÔNUS</span>Kit Conquiste Clientes: quem procurar, o que dizer, quanto cobrar e como mostrar resultado</p></li>
+<li><span>✓</span>Acesso vitalício e atualizações do curso</li>
+</ul>
+</div>
+<div style="padding:clamp(26px,4vw,44px);background:linear-gradient(160deg,rgba(167,139,250,.14),rgba(167,139,250,.02));border-left:1px solid var(--ln);display:flex;flex-direction:column;justify-content:center;gap:14px">
+<p class="mono mut" style="font-size:14px">Acesso completo por</p>
+<p class="glow" style="font:800 clamp(52px,6.4vw,80px)/1 var(--hd)">R$ 397,90</p>
+<p class="mono mut" style="font-size:14px">pagamento único · ou em até 12x no cartão · sem mensalidade do TimeLicita AI · sem renovação automática</p>
+<p class="small" style="color:#CFCCD5;border:1px solid var(--ln);border-radius:10px;padding:10px 12px;background:rgba(30,32,37,.45)"><b style="color:var(--red2)">Importante:</b> para os sistemas rodarem você precisa do aplicativo do Claude instalado no seu computador e de um plano pago do Claude (o Pro custa US$ 20/mês no plano mensal), contratado à parte, direto com a Anthropic. A busca de editais pode ser feita direto no PNCP, que é gratuito. O TimeLicita AI não cobra mensalidade.</p>
+<a href="https://pay.hotmart.com/F108731410W?checkoutMode=10" class="btn" data-mag style="margin-top:10px">Quero o TimeLicita AI agora</a>
+<p class="mono mut" style="font-size:12px">Compra segura pela Hotmart · Pix ou cartão · acesso liberado na hora</p>
+<p class="small" style="color:var(--red2)">Instalação ao vivo: poucas vagas por semana.</p>
+</div>
+</div>
+
+<div class="box inst rv">
+<div>
+<p class="kick" style="margin-bottom:8px">Opcional · <span style="background:var(--red);color:#fff;border-radius:6px;padding:2px 8px;display:inline-block">poucas vagas por semana</span></p>
+<h3 style="font-size:24px">Quer que eu monte com você? <span class="glow">+ R$ 197,00</span></h3>
+<p class="mut" style="margin-top:8px">Na página de pagamento do curso, marque a opção <b style="color:var(--ink)">Instalação ao vivo</b>. O valor é somado ao curso, no mesmo pagamento.</p>
+<ul><li>Chamada ao vivo de cerca de 1h30, com tela compartilhada</li><li>Sistema, skills, clientes, buscas e agenda configurados juntos</li><li>Tira-dúvidas durante a configuração</li><li>Você sai da chamada com a assessoria rodando</li></ul>
+</div>
+<a href="https://pay.hotmart.com/F108731410W?checkoutMode=10" class="btn ghost" data-mag>Quero com instalação</a>
+</div>
+
+<div class="box rv" style="padding:clamp(24px,4vw,36px);margin-top:20px">
+<p class="kick" style="margin-bottom:8px">Quanto custa de verdade</p>
+<h3 style="font-size:24px;margin-bottom:14px">Pague uma vez. <span class="glow">O robô não vira mensalidade.</span></h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px">
+<div style="border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:18px"><p class="mono mut small">Plataformas de licitação</p><p style="margin-top:6px;color:#CFCCD5">O robô de lances costuma vir dentro dos planos pagos das plataformas, junto com a busca de editais.</p></div>
+<div style="border:1px solid var(--red);border-radius:12px;padding:18px;background:rgba(167,139,250,.08)"><p class="mono small" style="color:var(--red2)">TimeLicita AI</p><p style="margin-top:6px">R$ 397,90 uma vez só: robô de lances, busca automática, sistema e aulas, com acesso vitalício. Por fora, você paga só o plano do Claude: a busca pode ser feita no PNCP, que é gratuito.</p></div>
+</div>
+</div>
+</section>
+
+<!-- GARANTIA -->
+<section class="wrap" style="padding-top:28px">
+<div class="box rv" style="padding:30px;display:flex;flex-wrap:wrap;align-items:center;gap:28px">
+<p class="glow" style="flex:none;width:120px;height:120px;border-radius:50%;border:2px solid var(--red);display:flex;align-items:center;justify-content:center;font:800 46px var(--hd);box-shadow:0 0 30px rgba(167,139,250,.4),inset 0 0 30px rgba(167,139,250,.14)">7d</p>
+<div style="flex:1 1 320px"><h3 style="margin-bottom:8px">Garantia incondicional de 7 dias</h3><p class="mut">Assista, instale e teste. Se não for para você, peça o reembolso pela própria Hotmart dentro de 7 dias e receba 100% do valor de volta. Sem perguntas.</p></div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="duvidas" class="sec wrap" style="max-width:880px">
+<p class="kick rv">Perguntas frequentes</p>
+<h2 class="rv" style="margin-bottom:36px">Antes de você perguntar.</h2>
+<div style="display:flex;flex-direction:column;gap:10px">
+<details class="rv"><summary>Qual a diferença para usar o ChatGPT ou um pacote de prompts?</summary><p>Prompt e chat respondem quando você pergunta. Aqui o Claude age: procura os editais, manda no WhatsApp do cliente, marca no Google Agenda e atualiza o seu sistema, sozinho e no horário que você escolher.</p></details>
+<details class="rv"><summary>Preciso saber programar?</summary><p>Não. Tudo é feito conversando com o Claude em português e instalando arquivos prontos. As aulas mostram cada passo.</p></details>
+<details class="rv"><summary>Que plano do Claude eu preciso?</summary><p>Um plano pago do Claude (Pro ou superior; o Pro custa US$ 20/mês no plano mensal). A assinatura é feita direto com a Anthropic e não está incluída no curso.</p></details>
+<details class="rv"><summary>Serve para quem licita só para a própria empresa?</summary><p>O TimeLicita AI foi feito para assessorias e analistas que cuidam de várias empresas. Funciona com uma empresa só, mas boa parte do curso (grupos de clientes no WhatsApp, relatório semanal, organização por cliente) não vai fazer sentido para você.</p></details>
+<details class="rv"><summary>Preciso deixar o computador ligado?</summary><p>Sim, nos horários das rotinas, com o Claude aberto e o WhatsApp Web conectado. Fora desses horários, não precisa.</p></details>
+<details class="rv"><summary>Preciso de algum outro serviço pago?</summary><p>Só do plano do Claude. A busca de editais pode ser feita direto no PNCP, o portal público e gratuito do governo. Alguns portais de disputa cobram pelo acesso, e isso continua à parte, direto com cada portal.</p></details>
+<details class="rv"><summary>Onde ficam os dados dos meus clientes?</summary><p>Na sua pasta de trabalho, no seu computador, e na sua conta. Nada fica com o TimeLicita AI.</p></details>
+<details class="rv"><summary>A análise de habilitação substitui um advogado?</summary><p>Não. Ela faz o trabalho pesado de leitura e conferência, e você revisa antes de protocolar. Em casos de risco alto, a revisão jurídica continua recomendada.</p></details>
+<details class="rv"><summary>Como funciona a instalação ao vivo?</summary><p>São poucas vagas por semana, porque cada instalação é feita por mim, ao vivo. Você marca a opção na página de pagamento (+ R$ 197,00). Depois da compra, a gente marca um horário pelo WhatsApp. Numa chamada de cerca de 1h30, com tela compartilhada, eu instalo o sistema e as skills, configuro os seus clientes, as buscas e o Google Agenda, e tiro as suas dúvidas na hora.</p></details>
+<details class="rv"><summary>O robô de lances está incluso mesmo?</summary><p>Sim, no mesmo preço do curso, sem mensalidade. É uma extensão do Chrome, com tutorial em vídeo para instalar e configurar. Você cadastra os itens com o mínimo da sua planilha e escolhe, por portal, entre Sugerir (você confirma cada lance) e Automático.</p></details>
+<details class="rv"><summary>Robô de lances é permitido?</summary><p>O robô só executa o que você definiu: o mínimo de cada item e o intervalo de lance do portal. O que vale é a regra de cada disputa: alguns editais e portais proíbem ferramentas de automação, então leia o edital e o regulamento do portal antes. No modo Automático, o uso é por sua conta e risco; o login, o captcha e a negociação com o pregoeiro ficam sempre com você.</p></details>
+<details class="rv"><summary>Por quanto tempo tenho acesso?</summary><p>Para sempre. O acesso é vitalício: você assiste e revê as aulas quantas vezes quiser.</p></details>
+<details class="rv"><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso pela própria Hotmart e receba 100% do valor de volta.</p></details>
+<details class="rv"><summary>Vou ser empurrado para comprar mais coisa depois?</summary><p>Não. O curso já vem completo, com o sistema, as skills, as rotinas, o robô de lances e os 2 bônus. A única opção a mais é a instalação ao vivo (+ R$ 197,00), que você marca na própria página de pagamento.</p></details>
+</div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="sec wrap" style="padding-bottom:70px">
+<div class="box neon rv" style="padding:clamp(34px,6vw,72px);text-align:center">
+<h2 style="margin-bottom:16px">Coloque sua assessoria para <span class="glow">rodar sozinha. Até os lances.</span></h2>
+<p style="color:#CFCCD5;font-size:19px;max-width:640px;margin:0 auto 32px">Ou você pode abrir portal por portal e cobrir lance por lance mais uma vez. Cada dia na mão é tempo que poderia ir para um cliente novo.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center"><a href="#oferta" class="btn" data-mag>Quero o TimeLicita AI por R$ 397,90</a><a href="https://wa.me/5562991788032?text=Ol%C3%A1%2C%20Robson!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20TimeLicita%20AI." class="btn ghost" data-mag>Tirar dúvidas pelo WhatsApp</a></div>
+</div>
+</section>
+
+<footer class="wrap" style="padding-bottom:110px;text-align:center;font-size:13px;color:#A5A2AE">
+<img src="/logo-nav.webp" alt="TimeLicita AI" style="height:32px;width:auto;margin:0 auto 14px">
+<p>O TimeLicita AI é um curso independente e não tem vínculo com a Anthropic, a Meta, o Google, órgãos públicos ou portais de licitação. Claude, WhatsApp e Google Agenda são marcas de seus respectivos donos. Telas com dados de demonstração.</p>
+<p style="margin-top:14px;color:#87838D">TimeLicita AI é um produto da RBS Consultoria em Licitação Ltda · Aparecida de Goiânia/GO · dados completos nos <a href="/termos.html" style="color:#B4B2BD">termos de uso</a><br>Suporte: <a href="https://wa.me/5562991788032" style="color:#B4B2BD">WhatsApp (62) 99178-8032</a> · <a href="/privacidade.html" style="color:#B4B2BD">Política de privacidade</a> · <a href="/termos.html" style="color:#B4B2BD">Termos de uso</a> · <a href="/cookies.html" style="color:#B4B2BD">Cookies</a> · <a href="#" onclick="window.tlCookies&&tlCookies();return false" style="color:#B4B2BD">Preferências de cookies</a></p>
+<p style="margin-top:8px;color:#57535C">© 2026 RBS Consultoria em Licitação. Resultados dependem do uso e da conferência de cada assessoria.</p>
+</footer>
+
+<style>
+.mbar{display:none}
+@media (max-width:700px){.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:65;align-items:center;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(30,32,37,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--ln);transform:translateY(110%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.mbar.show{transform:none}.mbar p{flex:1;font:600 14px/1.25 var(--hd)}.mbar p small{display:block;font:500 11px var(--mo);color:var(--mut)}.mbar .btn{padding:12px 16px;min-height:0;font-size:15px;white-space:nowrap}
+body.mb .wa{bottom:84px!important}body.mb .btt{bottom:146px}footer{padding-bottom:150px!important}}
+</style>
+<div class="mbar" id="mbar"><p>Curso + robô de lances<small>R$ 397,90 · garantia de 7 dias</small></p><a href="#oferta" class="btn">Quero agora</a></div>
+<script>
+{const m=document.getElementById('mbar'),of=document.getElementById('oferta'),hb=document.querySelector('.hbtns');let vOf=false,vH=true;
+const up=()=>{const s=!vH&&!vOf;m.classList.toggle('show',s);document.body.classList.toggle('mb',s&&innerWidth<=700)};
+if('IntersectionObserver' in window){new IntersectionObserver(e=>{vH=e[0].isIntersecting||e[0].boundingClientRect.top>0;up()}).observe(hb);new IntersectionObserver(e=>{vOf=e[0].isIntersecting;up()},{rootMargin:'0px 0px -20% 0px'}).observe(of)}}
+</script>
+<button type="button" class="btt" id="btt" aria-label="Voltar ao topo" data-mag><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" class="trk"/><circle cx="24" cy="24" r="21" class="prg" id="bttp"/><path d="M24 31V17m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div class="cring" id="cring" aria-hidden="true"></div>
+<a data-mag href="https://wa.me/5562991788032?text=Ol%C3%A1%2C%20Robson!%20Quero%20saber%20mais%20sobre%20o%20TimeLicita%20AI." aria-label="Falar no WhatsApp" class="wa" style="position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(37,211,102,.4)"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script>
+{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// rastro neon do mouse
+const cv=document.getElementById('trail');
+if(!reduce&&cv.getContext){
+  const ctx=cv.getContext('2d');
+  const spr=document.createElement('canvas');spr.width=spr.height=48;
+  const sc=spr.getContext('2d'),gg=sc.createRadialGradient(24,24,0,24,24,24);
+  gg.addColorStop(0,'rgba(240,233,255,1)');gg.addColorStop(.25,'rgba(167,139,250,.85)');gg.addColorStop(1,'rgba(167,139,250,0)');
+  sc.fillStyle=gg;sc.fillRect(0,0,48,48);
+  const N=22;let trail=[],sparks=[],mouse=null,idle=0,running=false,touch=false,fade=90;
+  const size=()=>{const d=Math.min(devicePixelRatio||1,1.5);cv.width=innerWidth*d;cv.height=innerHeight*d;ctx.setTransform(d,0,0,d,0,0)};
+  size();addEventListener('resize',size);
+  const loop=()=>{
+    ctx.clearRect(0,0,innerWidth,innerHeight);
+    if(mouse){
+      const NN=touch?10:N;for(let i=0;i<N;i++){const p=trail[i],t=i===0?mouse:trail[i-1],k=touch?(i===0?1:.75):(i===0?.55:.42);p.x+=(t.x-p.x)*k;p.y+=(t.y-p.y)*k}
+      ctx.globalCompositeOperation='lighter';
+      for(let i=NN-1;i>=0;i--){const p=trail[i],f=1-i/NN,s=6+28*f;ctx.globalAlpha=f*.9*Math.max(0,1-idle/fade);ctx.drawImage(spr,p.x-s/2,p.y-s/2,s,s)}
+      ctx.globalAlpha=Math.max(0,1-idle/fade)*.9;ctx.strokeStyle='rgba(196,170,255,.55)';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(trail[0].x,trail[0].y);for(let i=1;i<NN;i++)ctx.lineTo(trail[i].x,trail[i].y);ctx.stroke();
+      for(const s of sparks){s.x+=s.vx;s.y+=s.vy;s.vy+=.02;s.life-=.025;if(s.life>0){ctx.globalAlpha=s.life;ctx.drawImage(spr,s.x-6,s.y-6,12,12)}}
+      sparks=sparks.filter(s=>s.life>0);
+      ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';
+      idle++;
+    }
+    if(idle>fade+10&&!sparks.length){running=false;ctx.clearRect(0,0,innerWidth,innerHeight);return}
+    requestAnimationFrame(loop);
+  };
+  const move=e=>{
+    const p=e.touches?e.touches[0]:e;
+    const t=!!e.touches||e.pointerType==='touch'||e.pointerType==='pen';
+    if(t!==touch){touch=t;fade=t?14:90;mouse=null}
+    if(!mouse){trail=[];for(let i=0;i<N;i++)trail.push({x:p.clientX,y:p.clientY})}
+    mouse={x:p.clientX,y:p.clientY};
+    if(sparks.length<(touch?12:40)&&Math.random()<(touch?.25:.5))sparks.push({x:p.clientX,y:p.clientY,vx:(Math.random()-.5)*1.6,vy:(Math.random()-.5)*1.6,life:1});
+    idle=0;if(!running){running=true;requestAnimationFrame(loop)}
+  };
+  addEventListener('pointermove',move,{passive:true});
+  addEventListener('touchmove',move,{passive:true});
+  addEventListener('touchstart',e=>{mouse=null;move(e)},{passive:true});
+  const end=()=>{if(touch&&idle<fade)idle=Math.max(idle,fade-8)};
+  addEventListener('touchend',end,{passive:true});addEventListener('touchcancel',end,{passive:true});
+}
+
+// título digitando
+const tw=document.getElementById('tw'),full=tw.textContent;
+if(!reduce&&innerWidth>900){tw.textContent='';let i=0;const t=setInterval(()=>{tw.textContent=full.slice(0,++i);if(i>=full.length)clearInterval(t)},42)}
+
+// passos dos agentes abrem com um toque no celular
+document.querySelectorAll('.ag .how').forEach(h=>{h.setAttribute('role','button');h.tabIndex=0;const t=()=>{if(innerWidth<=700)h.closest('.ag').classList.toggle('open')};h.addEventListener('click',t);h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})});
+
+// revelar ao rolar
+const els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});els.forEach(el=>io.observe(el))}else els.forEach(el=>el.classList.add('in'));
+
+}
+</script>
+
+
+<script>
+// os dois vídeos começam sozinhos, sem som, ao aparecer na tela; se o navegador barrar, tenta de novo no próximo gesto
+{const vs=['vid','vclaude'].map(id=>document.getElementById(id)).filter(Boolean).map(v=>({v,vis:!('IntersectionObserver' in window),stop:false,tap:0}));
+const go=o=>{const v=o.v;if(!o.vis||o.stop||!v.paused)return;if(v.networkState===3&&!v.src){const f=[...v.querySelectorAll('source')].pop();if(f)v.src=f.src}const p=v.play();if(p)p.catch(()=>{})};
+const all=()=>{if(!document.hidden)vs.forEach(go)};
+vs.forEach(o=>{const v=o.v;v.defaultMuted=true;v.muted=true;
+['pointerdown','pointerup','click','keydown'].forEach(e=>v.addEventListener(e,()=>{o.tap=Date.now()}));
+v.addEventListener('pause',()=>{if(Date.now()-o.tap<700)o.stop=true});
+v.addEventListener('play',()=>{o.stop=false});
+v.addEventListener('canplay',()=>go(o));
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{o.vis=es[es.length-1].isIntersecting;if(o.vis)go(o);else if(v.id==='vclaude')v.pause()},{threshold:.25}).observe(v)});
+['load','pageshow','focus','scroll'].forEach(e=>addEventListener(e,all,{passive:true}));
+['touchend','click','keydown'].forEach(e=>addEventListener(e,()=>setTimeout(all,50),{passive:true}));
+document.addEventListener('visibilitychange',all)}
+</script>
+<script src="/lenis.min.js" defer></script>
+<script>
+addEventListener('DOMContentLoaded',()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const nav=document.getElementById('nav'),navprog=document.getElementById('navprog');
+
+// 9 · rolagem suave (Lenis, só com mouse; no celular fica a rolagem nativa)
+let lenis=null;
+if(!reduce&&fine&&window.Lenis){lenis=new Lenis({lerp:.1,wheelMultiplier:1,anchors:false});const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}
+const absTop=el=>{let y=0;while(el){y+=el.offsetTop;el=el.offsetParent}return y};
+const goTo=(target)=>{
+  const y=target===0?0:Math.max(0,absTop(target)-(nav.offsetHeight+16));
+  if(lenis)lenis.scrollTo(y,{duration:1.2});
+  else scrollTo({top:y,behavior:reduce?'auto':'smooth'});
+};
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');if(!a)return;
+  const id=a.getAttribute('href').slice(1);
+  const t=id===''||id==='top'?0:document.getElementById(id);
+  if(t===null)return;
+  e.preventDefault();closeAll();goTo(t);
+  if(t!==0)history.replaceState(null,'','#'+id);
+});
+
+// 5 · nav fixa + barra de progresso + link ativo
+const btt=document.getElementById('btt'),bttp=document.getElementById('bttp'),C=131.95;
+const secs=['robo','rotina','paraquem','curso','duvidas'].map(id=>document.getElementById(id));
+const links=[...document.querySelectorAll('.nav-links>a')];
+const onScroll=()=>{
+  const y=scrollY,max=document.documentElement.scrollHeight-innerHeight,p=max>0?y/max:0;
+  nav.classList.toggle('scrolled',y>20);
+  navprog.style.transform='scaleX('+p+')';
+  btt.classList.toggle('show',y>700);
+  bttp.style.strokeDashoffset=C*(1-p);
+  let cur=-1;secs.forEach((s,i)=>{if(!s)return;const r=s.getBoundingClientRect();if(r.top<innerHeight*.4&&r.bottom>innerHeight*.4)cur=i});
+  links.forEach((l,i)=>l.classList.toggle('cur',i===cur));
+};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// 10 · voltar ao topo
+btt.addEventListener('click',()=>goTo(0));
+
+// 7 · dropdown + menu do celular
+const dd=document.getElementById('dd'),ddb=dd.querySelector('button'),menubtn=document.getElementById('menubtn');
+const setDD=o=>{dd.classList.toggle('open',o);ddb.setAttribute('aria-expanded',o)};
+const setMenu=o=>{nav.classList.toggle('menu-open',o);menubtn.setAttribute('aria-expanded',o);menubtn.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')};
+function closeAll(){setDD(false);setMenu(false)}
+ddb.addEventListener('click',e=>{e.stopPropagation();if(fine&&innerWidth>900)setDD(true);else setDD(!dd.classList.contains('open'))});
+if(fine){let tm;dd.addEventListener('mouseenter',()=>{if(innerWidth>900){clearTimeout(tm);setDD(true)}});dd.addEventListener('mouseleave',()=>{if(innerWidth>900)tm=setTimeout(()=>setDD(false),180)})}
+menubtn.addEventListener('click',e=>{e.stopPropagation();setMenu(!nav.classList.contains('menu-open'))});
+document.addEventListener('click',e=>{if(!nav.contains(e.target))closeAll()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeAll();ddb.blur()}});
+
+// 4 · reveal escalonado (cards lado a lado entram um depois do outro)
+document.querySelectorAll('.ags,.fit,.mods,.steps').forEach(g=>[...g.children].forEach((c,i)=>{if(i%2){c.style.transitionDelay='.12s';setTimeout(()=>c.style.transitionDelay='',2500)}}));
+document.querySelectorAll('#antes .pair').forEach((c,i)=>{if(!c.classList.contains('in')&&i%2===0)c.classList.add('rv-l')});
+
+if(reduce||!fine)return;
+
+// 2 · spotlight que segue o mouse dentro dos cards
+document.querySelectorAll('.box').forEach(b=>b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.setProperty('--mx',(e.clientX-r.left)+'px');b.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true}));
+
+// 3 · tilt 3D nos cards
+document.querySelectorAll('[data-tilt]').forEach(el=>{
+  const max=parseFloat(el.dataset.tilt)||5;let raf=0;
+  el.addEventListener('pointermove',e=>{
+    if(!el.classList.contains('in'))return;
+    cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{
+      const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      el.style.transition='transform .12s ease-out,box-shadow .25s,border-color .25s';
+      el.style.transform='perspective(1100px) rotateX('+(-y*max)+'deg) rotateY('+(x*max)+'deg) translateY(-4px)';
+    });
+  });
+  el.addEventListener('pointerleave',()=>{cancelAnimationFrame(raf);el.style.transition='transform .6s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s';el.style.transform=''});
+});
+
+// 1 · botões magnéticos
+const mags=[...document.querySelectorAll('[data-mag]')];
+addEventListener('pointermove',e=>{
+  for(const m of mags){
+    const r=m.getBoundingClientRect();if(!r.width)continue;
+    const cx=r.left+r.width/2,cy=r.top+r.height/2,dx=e.clientX-cx,dy=e.clientY-cy;
+    const reach=Math.max(r.width,r.height)/2+40;
+    if(Math.abs(dx)<reach&&Math.abs(dy)<r.height/2+40){
+      const lim=m.classList.contains('sm')?6:12,cl=(v,h)=>Math.max(-lim,Math.min(lim,v/h*lim));
+      m.style.setProperty('--tx',cl(dx,r.width/2+40).toFixed(1)+'px');m.style.setProperty('--ty',cl(dy,r.height/2+40).toFixed(1)+'px');
+    }else if(m.style.getPropertyValue('--tx')){m.style.removeProperty('--tx');m.style.removeProperty('--ty')}
+  }
+},{passive:true});
+
+// 8 · cursor personalizado: anel que segue o mouse e cresce nos itens clicáveis
+const ring=document.getElementById('cring');let rx=-100,ry=-100,tx=-100,ty=-100,moving=false;
+const step=()=>{rx+=(tx-rx)*.2;ry+=(ty-ry)*.2;ring.style.transform='translate('+rx+'px,'+ry+'px)';if(Math.abs(tx-rx)+Math.abs(ty-ry)>.3)requestAnimationFrame(step);else moving=false};
+addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;ring.classList.add('on');if(!moving){moving=true;requestAnimationFrame(step)}
+  ring.classList.toggle('hov',!!e.target.closest('a,button,summary,.chip'))},{passive:true});
+document.addEventListener('pointerleave',()=>ring.classList.remove('on'));
+addEventListener('pointerdown',()=>ring.classList.add('down'));addEventListener('pointerup',()=>ring.classList.remove('down'));
+});
+</script>
+
+<!-- Aviso de cookies (medição de anúncios só carrega depois do aceite) -->
+<style>
+#ckb{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;background:rgba(42,45,52,.97);border:1px solid rgba(167,139,250,.4);border-radius:16px;padding:16px 18px;color:#F4F3F6;font:14px/1.55 Inter,system-ui,sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.5);display:none}
+#ckb p{margin:0 0 12px;color:#CFCCD5}#ckb a{color:#C4AAFF}
+#ckb .r{display:flex;gap:10px;flex-wrap:wrap}
+#ckb button{cursor:pointer;border-radius:999px;padding:9px 18px;font:600 14px Inter,system-ui,sans-serif;border:1px solid #C6F135}
+#ckb .ok{background:#C6F135;color:#fff}#ckb .no{background:transparent;color:#F4F3F6;border-color:rgba(244,243,246,.35)}
+</style>
+<div id="ckb" role="dialog" aria-live="polite" aria-label="Aviso de cookies">
+<p>Esta página guarda no seu navegador apenas a sua escolha sobre cookies. Ferramentas de medição de anúncios só são ativadas se você aceitar. Saiba mais na <a href="/cookies.html">política de cookies</a> e na <a href="/privacidade.html">política de privacidade</a>.</p>
+<div class="r"><button class="ok" type="button" id="ckok">Aceitar</button><button class="no" type="button" id="ckno">Recusar</button></div>
+</div>
+<script>
+(function(){
+var PIXEL='',K='tl_consent'; // PIXEL: preencher com o ID do Meta Pixel do TimeLicita quando for rodar anúncios
+function get(){try{return localStorage.getItem(K)}catch(e){return null}}
+function set(v){try{localStorage.setItem(K,v)}catch(e){}}
+function loadPixel(){if(!PIXEL||window.fbq)return;!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL);fbq('track','PageView');fbq('track','ViewContent',{content_name:'TimeLicita AI',value:397.9,currency:'BRL'});}
+var b=document.getElementById('ckb');
+function show(){b.style.display='block'}function hide(){b.style.display='none'}
+document.getElementById('ckok').onclick=function(){set('yes');hide();loadPixel()};
+document.getElementById('ckno').onclick=function(){set('no');hide()};
+window.tlCookies=show;
+var c=get();if(c==='yes')loadPixel();else if(c!=='no')show();
+// Repassa UTMs e origem do anúncio para o checkout da Hotmart
+try{var q=new URLSearchParams(location.search),keep=new URLSearchParams();
+['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck','fbclid'].forEach(function(k){if(q.get(k))keep.set(k,q.get(k))});
+if(!keep.get('src')&&q.get('utm_content'))keep.set('src',q.get('utm_content'));
+if([...keep.keys()].length){document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){var u=new URL(a.href);keep.forEach(function(v,k){u.searchParams.set(k,v)});a.href=u.toString()})}}catch(e){}
+})();
+</script>
+</body>
+</html>
